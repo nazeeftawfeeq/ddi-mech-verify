@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, Role KB, or verification pipeline, please cite this work."
+title: "Neuro-Symbolic and Cross-Modal Verification of LLM Drug-Drug Interaction Mechanism Explanations"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+type: software
+repository-code: "https://github.com/nazeeftawfeeq/ddi-mech-verify"
+url: "https://github.com/nazeeftawfeeq/ddi-mech-verify"
+authors:
+  - family-names: Jalal
+    given-names: Nazeef Tawfeeq
+    email: nazeef.jalal@northsouth.edu
+    orcid: "https://orcid.org/0009-0000-3067-1663"
+    affiliation: "Department of Electrical and Computer Engineering, North South University"
+  - family-names: Rahman
+    given-names: Obayed Ur
+    email: obayed.rahman@northsouth.edu
+    orcid: "https://orcid.org/0009-0004-6967-8028"
+    affiliation: "Department of Electrical and Computer Engineering, North South University"
+  - family-names: Rahman
+    given-names: Shumaiha
+    email: shumaiha.rahman@northsouth.edu
+    orcid: "https://orcid.org/0009-0006-7284-1687"
+    affiliation: "Department of Electrical and Computer Engineering, North South University"
+  - family-names: Uddin
+    given-names: Sami
+    email: sami.uddin02@northsouth.edu
+    orcid: "https://orcid.org/0009-0006-7673-3982"
+    affiliation: "Department of Electrical and Computer Engineering, North South University"
+  - family-names: Khan
+    given-names: Riasat
+    email: riasat.khan@northsouth.edu
+    orcid: "https://orcid.org/0000-0002-5429-2235"
+    affiliation: "Department of Electrical and Computer Engineering, North South University"
+keywords:
+  - drug-drug interactions
+  - claim verification
+  - neuro-symbolic reasoning
+  - clinical natural language processing
+  - medication safety
+  - large language models
+preferred-citation:
+  type: article
+  title: "Neuro-Symbolic and Cross-Modal Verification of LLM Drug-Drug Interaction Mechanism Explanations"
+  authors:
+    - family-names: Jalal
+      given-names: Nazeef Tawfeeq
+    - family-names: Rahman
+      given-names: Obayed Ur
+    - family-names: Rahman
+      given-names: Shumaiha
+    - family-names: Uddin
+      given-names: Sami
+    - family-names: Khan
+      given-names: Riasat
+  journal: "Journal of Biomedical Informatics"
+  year: 2026

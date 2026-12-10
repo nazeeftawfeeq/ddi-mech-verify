@@ -1,0 +1,56 @@
+{
+  "auxiliary_counts": {
+    "adversarial_exam_falsified": 126,
+    "adversarial_exam_total": 223,
+    "evidence_pairs": 70,
+    "explanation_stance": 44,
+    "extraction_fidelity": 30,
+    "refutable_ceiling_audit": 45
+  },
+  "benchmark_name": "ddi-mech-verify",
+  "dev_pairs": 120,
+  "dev_test_drug_overlap": 0,
+  "dev_unique_drugs": 227,
+  "inter_rater_reliability": {
+    "test_enriched": {
+      "cohen_kappa": 0.86,
+      "gwet_ac1": 0.87
+    },
+    "test_random": {
+      "cohen_kappa": 0.72,
+      "gwet_ac1": 0.79
+    }
+  },
+  "label_counts": {
+    "FALSE": 82,
+    "NOT_CHECKABLE": 42,
+    "TRUE": 253,
+    "UNCERTAIN": 82
+  },
+  "license": "CC-BY-4.0",
+  "sha256": {
+    "README.md": "4493313e43358e60997519161bbe164eb2e7c38927e4a3baa9b8c9828f7766ba",
+    "adversarial_exam.csv": "a7ea948bea67d9945ca84f1a53a218e42c67faeb7ad308f3289fb49b67cac13a",
+    "auxiliary_evidence_pairs.csv": "56c1f05e9a4481094ea7cb0d7b87716c4e1e42029f3b0c7b8215b469b80d988c",
+    "auxiliary_explanation_stance.csv": "a39c0046d90a192767938bfc973100f06ae147d057dc93f06188c23b073157ed",
+    "auxiliary_extraction_fidelity.csv": "da9df68ee1e030683ea1e85cba54fb75eef2aea6776e86d4b8ae88fb20773107",
+    "ddi_mech_claims.csv": "6c5533b74c46d598c85d9d30f6fc4a8726fb338e02ed3a1ce09df86cb6d9674e",
+    "ddi_mech_claims.jsonl": "1ba8c4559a8d246574e0cf851b93d24284c1845c1d90ddd22e98f28d960aa6b0",
+    "drug_pairs.csv": "64f3c39d940475cc9dc00bb28edb1b14a4afd4dff6aef28c1d3f7a50967a32ac",
+    "refutable_ceiling_audit.csv": "e3634417520104bde716beabdfb841de5b374e372023948193984f13eec890bf"
+  },
+  "split_counts": {
+    "dev": 209,
+    "test_enriched": 100,
+    "test_flagged": 30,
+    "test_random": 120
+  },
+  "test_pairs": 60,
+  "test_pool_size": 2282,
+  "test_s1_size": 296,
+  "test_s2_size": 1836,
+  "test_unique_drugs": 115,
+  "total_claims": 459,
+  "total_drug_pairs": 180,
+  "version": "1.0.0"
+}

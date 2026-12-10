@@ -1,0 +1,13 @@
+section_id,section_title,is_prose_body,word_count,sentence_count,mean_sent_len,sd_sent_len,burstiness_cv,max_sent_len,n_sent_gt_30,n_sent_gt_38,n_semicolons,n_stacked_conj,n_ai_buzzwords,n_stock_phrases,n_formal_conj_adv
+abstract,Abstract,True,250,15,16.67,5.19,0.311,28,0,0,0,0,0,0,0
+sec_1,Introduction,True,686,46,14.91,5.27,0.353,25,0,0,0,0,0,0,0
+sec_2,Related Work,True,546,36,15.17,4.92,0.324,28,0,0,0,0,0,0,0
+sec_3,Benchmark and Methods,True,2368,146,16.22,6.0,0.37,30,0,0,0,0,0,0,0
+sec_4,Results,True,1868,114,16.39,5.53,0.338,30,0,0,0,0,0,0,0
+sec_5,Discussion,True,853,49,17.41,6.37,0.366,29,0,0,0,0,0,0,0
+sec_6,Conclusion,True,161,10,16.1,5.73,0.356,28,0,0,0,0,0,0,0
+backmatter_1,CRediT authorship contribution statement,False,73,5,14.6,3.93,0.269,18,0,0,0,0,0,0,0
+backmatter_2,Declaration of competing interest,False,6,1,6.0,0.0,0.0,6,0,0,0,0,0,0,0
+backmatter_3,Acknowledgments,False,33,1,33.0,0.0,0.0,33,1,0,0,0,0,0,0
+backmatter_4,Data and code availability,False,26,1,26.0,0.0,0.0,26,0,0,0,0,0,0,0
+OVERALL_PROSE_BODY,Overall Prose Body (Abstract + Sections 1-6),True,6732,416,16.18,5.76,0.356,30,0,0,0,0,0,0,0

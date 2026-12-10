@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.pytest-basetemp/
+
+# Secrets / environment
+.env
+.env.local
+
+# Rebuilt restricted/large local stores & trained model weights
+data/raw/primekg/
+data/processed/drug_property_store.parquet
+data/processed/ddinter_evidence_store.parquet
+data/processed/label_evidence_store.parquet
+results/v2/caches/phase5_training_corpus.parquet
+results/v2/models/
+**/checkpoints/
+**/*.pt
+**/*.safetensors
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/settings.json

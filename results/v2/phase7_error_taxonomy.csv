@@ -1,0 +1,33 @@
+section,system,category,count,denominator,rate_pct,notes
+adversarial_exam_far,medgemma_4b_qlora_prose_plus_kb,action_flip,6,32,18.75,"Representative pattern: inhibits -> induces on non-CYP target (e.g., Drug induces factor Xa / cytokine / viral enzyme); substrate -> inhibits on CYP isoform (e.g., Drug inhibits CYP1A2 / CYP2D6)"
+adversarial_exam_far,medgemma_4b_qlora_prose_plus_kb,direction_flip,1,9,11.11,"Representative pattern: pharmacodynamic symptom direction reversal (e.g., Antihistamine increases allergy responses)"
+adversarial_exam_far,medgemma_4b_qlora_prose_plus_kb,paralog_swap,0,7,0.0,0 false accepts across 7 paralog_swap claims
+adversarial_exam_far,medgemma_4b_qlora_prose_plus_kb,partner_swap,0,2,0.0,0 false accepts across 2 partner_swap claims
+adversarial_exam_far,medgemma_4b_qlora_prose_plus_kb,object_swap,2,76,2.63,"Representative pattern: appended/concatenated object swap retaining true base clause (e.g., Drug is [true class] [swapped class])"
+adversarial_exam_summary,medgemma_4b_qlora_prose_plus_kb,overall_false_accepts,9,126,7.14,"Identical 9/126 false accepts across raw, margin-conformal, and margin+Phase4"
+adversarial_exam_far,local_neuro_symbolic_consensus,action_flip,6,32,18.75,"Representative pattern: inhibits -> induces on non-CYP target (e.g., Drug induces factor Xa / cytokine / viral enzyme); substrate -> inhibits on CYP isoform (e.g., Drug inhibits CYP1A2 / CYP2D6)"
+adversarial_exam_far,local_neuro_symbolic_consensus,direction_flip,0,9,0.0,0 false accepts (eliminated sole MedGemma QLoRA direction_flip false accept via cross-architecture fusion)
+adversarial_exam_far,local_neuro_symbolic_consensus,paralog_swap,0,7,0.0,0 false accepts across 7 paralog_swap claims
+adversarial_exam_far,local_neuro_symbolic_consensus,partner_swap,0,2,0.0,0 false accepts across 2 partner_swap claims
+adversarial_exam_far,local_neuro_symbolic_consensus,object_swap,2,76,2.63,"Representative pattern: appended/concatenated object swap retaining true base clause (e.g., Drug is [true class] [swapped class])"
+adversarial_exam_summary,local_neuro_symbolic_consensus,overall_false_accepts,8,126,6.35,Cross-architecture consensus removes 1/9 direction_flip false accept (9/126 -> 8/126)
+test_full_false_taxonomy,local_neuro_symbolic_consensus,caught_contradicted,8,50,16.0,"4 Phase 4 symbolic (2 compositional C1/C2, 2 role-polarity R1) + 4 pure cross-architecture neural consensus"
+test_full_false_taxonomy,local_neuro_symbolic_consensus,no_evidence_retrieved,0,50,0.0,0.0% of unflagged; every unseen FALSE pair has >=1 Role KB/PD-axis fact in K_c (5 unflagged claims had 0 prose sentences and relied on K_c only)
+test_full_false_taxonomy,local_neuro_symbolic_consensus,local_disagreement_or_below_margin,17,50,34.0,"40.5% of 42 unflagged; 7 DeBERTa-only, 6 MedGemma-only, 4 both-positive below tau_con=0.558 (4 prose-empty; 5 recovered by Edge-Cloud)"
+test_full_false_taxonomy,local_neuro_symbolic_consensus,parser_or_rule_miss,6,50,12.0,"14.3% of 42 unflagged; structured KB role exists without rule conflict (4 metabolite-identity or dual-role-guarded CYP roles, 2 unparsed negated transporter denials; 3/6 flagged by standalone GPT-6.1 Sol)"
+test_full_false_taxonomy,local_neuro_symbolic_consensus,silent_evidence_unrefutable,19,50,38.0,"45.2% of 42 unflagged; retrieved text & KB silent on claim refutation (18 prose+KB, 1 KB-only; 18/19 [94.7%] also unflagged by frontier GPT-6.1 Sol)"
+test_full_false_taxonomy,edge_cloud_con_disagree,caught_contradicted,13,50,26.0,"4 Phase 4 symbolic (2 C1/C2, 2 R1) + 4 local neural consensus + 5 Tier-3 GPT-6.1 Sol recoveries from local contradiction disagreements"
+test_full_false_taxonomy,edge_cloud_con_disagree,no_evidence_retrieved,0,50,0.0,0.0% of unflagged; every unseen FALSE pair has >=1 Role KB/PD-axis fact in K_c (5 unflagged claims had 0 prose sentences and relied on K_c only)
+test_full_false_taxonomy,edge_cloud_con_disagree,local_disagreement_or_below_margin,12,50,24.0,"32.4% of 37 unflagged; escalated to Tier-3 GPT-6.1 Sol but cloud also abstained/accepted (5 DeBERTa-only, 4 MedGemma-only, 3 both-positive below tau_con; 4 prose-empty)"
+test_full_false_taxonomy,edge_cloud_con_disagree,parser_or_rule_miss,6,50,12.0,"16.2% of 37 unflagged; structured KB role exists without rule conflict (4 metabolite-identity or dual-role-guarded CYP roles, 2 unparsed negated transporter denials; 3/6 flagged by standalone GPT-6.1 Sol)"
+test_full_false_taxonomy,edge_cloud_con_disagree,silent_evidence_unrefutable,19,50,38.0,"51.4% of 37 unflagged; retrieved text & KB silent on claim refutation (18 prose+KB, 1 KB-only; 18/19 [94.7%] also unflagged by frontier GPT-6.1 Sol)"
+refutable_ceiling_crosscheck,local_neuro_symbolic_consensus,caught_contradicted,2,13,15.38,"Expert Set B labels: REFUTED=1, ROLE_CONFLICT=1, NOT_REFUTABLE=0"
+refutable_ceiling_crosscheck,local_neuro_symbolic_consensus,no_evidence_retrieved,0,13,0.0,"Expert Set B labels: REFUTED=0, ROLE_CONFLICT=0, NOT_REFUTABLE=0"
+refutable_ceiling_crosscheck,local_neuro_symbolic_consensus,local_disagreement_or_below_margin,1,13,7.69,"Expert Set B labels: REFUTED=0, ROLE_CONFLICT=0, NOT_REFUTABLE=1"
+refutable_ceiling_crosscheck,local_neuro_symbolic_consensus,parser_or_rule_miss,4,13,30.77,"Expert Set B labels: REFUTED=2, ROLE_CONFLICT=2, NOT_REFUTABLE=0"
+refutable_ceiling_crosscheck,local_neuro_symbolic_consensus,silent_evidence_unrefutable,6,13,46.15,"Expert Set B labels: REFUTED=0, ROLE_CONFLICT=0, NOT_REFUTABLE=6"
+refutable_ceiling_crosscheck,edge_cloud_con_disagree,caught_contradicted,2,13,15.38,"Expert Set B labels: REFUTED=1, ROLE_CONFLICT=1, NOT_REFUTABLE=0"
+refutable_ceiling_crosscheck,edge_cloud_con_disagree,no_evidence_retrieved,0,13,0.0,"Expert Set B labels: REFUTED=0, ROLE_CONFLICT=0, NOT_REFUTABLE=0"
+refutable_ceiling_crosscheck,edge_cloud_con_disagree,local_disagreement_or_below_margin,1,13,7.69,"Expert Set B labels: REFUTED=0, ROLE_CONFLICT=0, NOT_REFUTABLE=1"
+refutable_ceiling_crosscheck,edge_cloud_con_disagree,parser_or_rule_miss,4,13,30.77,"Expert Set B labels: REFUTED=2, ROLE_CONFLICT=2, NOT_REFUTABLE=0"
+refutable_ceiling_crosscheck,edge_cloud_con_disagree,silent_evidence_unrefutable,6,13,46.15,"Expert Set B labels: REFUTED=0, ROLE_CONFLICT=0, NOT_REFUTABLE=6"

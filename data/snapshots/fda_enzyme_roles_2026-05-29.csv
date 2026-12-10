@@ -1,0 +1,420 @@
+fda_name,drugbank_id,role,potency,target_surface,target,target_family,fda_column,fda_cell,drug_name,source,content_current_as_of
+abiraterone,DB05812,inhibitor,moderate,2D6,CYP2D6,CYP,CYP Mod INH,2D6 moderate inhibitor,Abiraterone,fda_cyp_transporter_table,2026-05-29
+acyclovir,DB00787,inhibitor,weak,1A2,CYP1A2,CYP,CYP WK INH,1A2 weak inhibitor,Acyclovir,fda_cyp_transporter_table,2026-05-29
+adagrasib,DB15568,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Adagrasib,fda_cyp_transporter_table,2026-05-29
+adefovir,DB13868,substrate,,OAT1,OAT1,OAT,TRNSP SUB,OAT1 substrate,Adefovir,fda_cyp_transporter_table,2026-05-29
+alfentanil,DB00802,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Alfentanil,fda_cyp_transporter_table,2026-05-29
+allopurinol,DB00437,inhibitor,weak,1A2,CYP1A2,CYP,CYP WK INH,1A2 weak inhibitor,Allopurinol,fda_cyp_transporter_table,2026-05-29
+alosetron,DB00969,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Alosetron,fda_cyp_transporter_table,2026-05-29
+alprazolam,DB00404,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Alprazolam,fda_cyp_transporter_table,2026-05-29
+amiodarone,DB01118,inhibitor,moderate,2C9,CYP2C9,CYP,CYP Mod INH,2C9 moderate inhibitor,Amiodarone,fda_cyp_transporter_table,2026-05-29
+amiodarone,DB01118,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6; 3A weak inhibitor,Amiodarone,fda_cyp_transporter_table,2026-05-29
+amiodarone,DB01118,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,2D6; 3A weak inhibitor,Amiodarone,fda_cyp_transporter_table,2026-05-29
+amiodarone,DB01118,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Amiodarone,fda_cyp_transporter_table,2026-05-29
+apalutamide,DB11901,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,Apalutamide,fda_cyp_transporter_table,2026-05-29
+apalutamide,DB11901,inducer,moderate,2C19,CYP2C19,CYP,CYP Mod IND,2C19 moderate inducer,Apalutamide,fda_cyp_transporter_table,2026-05-29
+apalutamide,DB11901,inducer,weak,2C9,CYP2C9,CYP,CYP WK IND,2C9 weak inducer,Apalutamide,fda_cyp_transporter_table,2026-05-29
+aprepitant,DB00673,inducer,weak,2C9,CYP2C9,CYP,CYP WK IND,2C9 weak inducer,Aprepitant,fda_cyp_transporter_table,2026-05-29
+aprepitant,DB00673,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Aprepitant,fda_cyp_transporter_table,2026-05-29
+aprepitant,DB00673,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Aprepitant,fda_cyp_transporter_table,2026-05-29
+armodafinil,DB06413,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Armodafinil,fda_cyp_transporter_table,2026-05-29
+atazanavir and ritonavir,,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+atazanavir and ritonavir,,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+atomoxetine,DB00289,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Atomoxetine,fda_cyp_transporter_table,2026-05-29
+atorvastatin,DB01076,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate substrate,Atorvastatin,fda_cyp_transporter_table,2026-05-29
+atorvastatin,DB01076,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Atorvastatin,fda_cyp_transporter_table,2026-05-29
+atorvastatin,DB01076,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Atorvastatin,fda_cyp_transporter_table,2026-05-29
+avanafil,DB06237,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Avanafil,fda_cyp_transporter_table,2026-05-29
+baricitinib,DB11817,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Baricitinib,fda_cyp_transporter_table,2026-05-29
+belumosudil,DB16703,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP inhibitor,Belumosudil,fda_cyp_transporter_table,2026-05-29
+belumosudil,DB16703,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP inhibitor,Belumosudil,fda_cyp_transporter_table,2026-05-29
+bosentan,DB00559,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Bosentan,fda_cyp_transporter_table,2026-05-29
+bosentan,DB00559,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Bosentan,fda_cyp_transporter_table,2026-05-29
+bosentan,DB00559,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Bosentan,fda_cyp_transporter_table,2026-05-29
+Brigatinib,DB12267,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Brigatinib,fda_cyp_transporter_table,2026-05-29
+budesonide,DB01222,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Budesonide,fda_cyp_transporter_table,2026-05-29
+bumetanide,DB00887,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Bumetanide,fda_cyp_transporter_table,2026-05-29
+bupropion,DB01156,inhibitor,strong,2D6,CYP2D6,CYP,CYP Strg INH,2D6 strong inhibitor,Bupropion,fda_cyp_transporter_table,2026-05-29
+bupropion,DB01156,substrate,sensitive,2B6,CYP2B6,CYP,CYP SENS SUB,2B6 sensitive substrate,Bupropion,fda_cyp_transporter_table,2026-05-29
+buspirone,DB00490,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Buspirone,fda_cyp_transporter_table,2026-05-29
+caffeine,DB00201,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Caffeine,fda_cyp_transporter_table,2026-05-29
+capmatinib,DB11791,inhibitor,moderate,1A2,CYP1A2,CYP,CYP Mod INH,1A2 moderate inhibitor,Capmatinib,fda_cyp_transporter_table,2026-05-29
+capmatinib,DB11791,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP inhibitor,Capmatinib,fda_cyp_transporter_table,2026-05-29
+capmatinib,DB11791,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP inhibitor,Capmatinib,fda_cyp_transporter_table,2026-05-29
+carbamazepine,DB00564,inducer,strong,2B6,CYP2B6,CYP,CYP Strg IND,2B6; 3A strong inducer,Carbamazepine,fda_cyp_transporter_table,2026-05-29
+carbamazepine,DB00564,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,2B6; 3A strong inducer,Carbamazepine,fda_cyp_transporter_table,2026-05-29
+carbamazepine,DB00564,inducer,weak,2C9,CYP2C9,CYP,CYP WK IND,2C9 weak inducer,Carbamazepine,fda_cyp_transporter_table,2026-05-29
+cefaclor,DB00833,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Cefaclor,fda_cyp_transporter_table,2026-05-29
+ceftizoxime,DB01332,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Ceftizoxime,fda_cyp_transporter_table,2026-05-29
+celecoxib,DB00482,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Celecoxib,fda_cyp_transporter_table,2026-05-29
+celecoxib,DB00482,substrate,sensitive,2C9,CYP2C9,CYP,CYP SENS SUB,2C9 sensitive substrate,Celecoxib,fda_cyp_transporter_table,2026-05-29
+cenobamate,DB06119,inhibitor,moderate,2C19,CYP2C19,CYP,CYP Mod INH,2C19 moderate inhibitor,Cenobamate,fda_cyp_transporter_table,2026-05-29
+cenobamate,DB06119,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,CYP3A moderate inducer b,Cenobamate,fda_cyp_transporter_table,2026-05-29
+ceritinib,DB09063,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Ceritinib,fda_cyp_transporter_table,2026-05-29
+ceritinib,DB09063,inhibitor,weak,2C9,CYP2C9,CYP,CYP WK INH,2C9 weak inhibitor,Ceritinib,fda_cyp_transporter_table,2026-05-29
+chlorzoxazone,DB00356,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Chlorzoxazone,fda_cyp_transporter_table,2026-05-29
+cilostazol,DB01166,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Cilostazol,fda_cyp_transporter_table,2026-05-29
+cimetidine,DB00501,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A; 1A2; 2D6 weak inhibitor,Cimetidine,fda_cyp_transporter_table,2026-05-29
+cimetidine,DB00501,inhibitor,weak,1A2,CYP1A2,CYP,CYP WK INH,3A; 1A2; 2D6 weak inhibitor,Cimetidine,fda_cyp_transporter_table,2026-05-29
+cimetidine,DB00501,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,3A; 1A2; 2D6 weak inhibitor,Cimetidine,fda_cyp_transporter_table,2026-05-29
+cimetidine,DB00501,inhibitor,,OCT2,OCT2,OCT,TRNSP INH,OCT2; MATE1; MATE2-K inhibitor,Cimetidine,fda_cyp_transporter_table,2026-05-29
+cimetidine,DB00501,inhibitor,,MATE1,SLC47A1,MATE,TRNSP INH,OCT2; MATE1; MATE2-K inhibitor,Cimetidine,fda_cyp_transporter_table,2026-05-29
+cimetidine,DB00501,inhibitor,,MATE2-K,SLC47A2,MATE,TRNSP INH,OCT2; MATE1; MATE2-K inhibitor,Cimetidine,fda_cyp_transporter_table,2026-05-29
+cinacalcet,DB01012,inhibitor,moderate,2D6,CYP2D6,CYP,CYP Mod INH,2D6 moderate inhibitor,Cinacalcet,fda_cyp_transporter_table,2026-05-29
+ciprofloxacin,DB00537,inhibitor,moderate,1A2,CYP1A2,CYP,CYP Mod INH,1A2 20 ; 3A moderate inhibitor,Ciprofloxacin,fda_cyp_transporter_table,2026-05-29
+ciprofloxacin,DB00537,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,1A2 20 ; 3A moderate inhibitor,Ciprofloxacin,fda_cyp_transporter_table,2026-05-29
+ciprofloxacin,DB00537,substrate,,OAT1,OAT1,OAT,TRNSP SUB,OAT1; OAT3 substrate,Ciprofloxacin,fda_cyp_transporter_table,2026-05-29
+ciprofloxacin,DB00537,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT1; OAT3 substrate,Ciprofloxacin,fda_cyp_transporter_table,2026-05-29
+clarithromycin,DB01211,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Clarithromycin,fda_cyp_transporter_table,2026-05-29
+clarithromycin,DB01211,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; OATP1B1; OATP1B3 inhibitor,Clarithromycin,fda_cyp_transporter_table,2026-05-29
+clarithromycin,DB01211,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,P-gp; OATP1B1; OATP1B3 inhibitor,Clarithromycin,fda_cyp_transporter_table,2026-05-29
+clarithromycin,DB01211,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,P-gp; OATP1B1; OATP1B3 inhibitor,Clarithromycin,fda_cyp_transporter_table,2026-05-29
+clobazam,DB00349,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Clobazam,fda_cyp_transporter_table,2026-05-29
+clopidogrel,DB00758,inhibitor,moderate,2C8,CYP2C8,CYP,CYP Mod INH,2C8 moderate inhibitor,Clopidogrel,fda_cyp_transporter_table,2026-05-29
+clopidogrel,DB00758,inhibitor,weak,2B6,CYP2B6,CYP,CYP WK INH,2B6 weak inhibitor,Clopidogrel,fda_cyp_transporter_table,2026-05-29
+clotrimazole,DB00257,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Clotrimazole,fda_cyp_transporter_table,2026-05-29
+clozapine,DB00363,substrate,moderate_sensitive,1A2,CYP1A2,CYP,CYP Mod SENS SUB,1A2 moderate sensitive substrate,Clozapine,fda_cyp_transporter_table,2026-05-29
+cobicistat,DB09065,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Cobicistat,fda_cyp_transporter_table,2026-05-29
+cobicistat,DB09065,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Cobicistat,fda_cyp_transporter_table,2026-05-29
+cobicistat,DB09065,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Cobicistat,fda_cyp_transporter_table,2026-05-29
+colchicine,DB01394,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Colchicine,fda_cyp_transporter_table,2026-05-29
+conivaptan,DB00872,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor 5,Conivaptan,fda_cyp_transporter_table,2026-05-29
+conivaptan,DB00872,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Conivaptan,fda_cyp_transporter_table,2026-05-29
+crizotinib,DB08865,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Crizotinib,fda_cyp_transporter_table,2026-05-29
+curcumin,DB11672,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Curcumin,fda_cyp_transporter_table,2026-05-29
+cyclosporine,DB00091,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Cyclosporine,fda_cyp_transporter_table,2026-05-29
+cyclosporine,DB00091,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,Cyclosporine,fda_cyp_transporter_table,2026-05-29
+cyclosporine,DB00091,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,Cyclosporine,fda_cyp_transporter_table,2026-05-29
+cyclosporine,DB00091,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,Cyclosporine,fda_cyp_transporter_table,2026-05-29
+cyclosporine,DB00091,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,Cyclosporine,fda_cyp_transporter_table,2026-05-29
+dabigatran etexilate,DB06695,substrate,,P-gp,ABCB1,P-gp,TRNSP SUB,P-gp substrate,Dabigatran etexilate,fda_cyp_transporter_table,2026-05-29
+dabrafenib,DB08912,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Dabrafenib,fda_cyp_transporter_table,2026-05-29
+dabrafenib,DB08912,inducer,weak,2C9,CYP2C9,CYP,CYP WK IND,2C9 weak inducer,Dabrafenib,fda_cyp_transporter_table,2026-05-29
+danicopan,DB15401,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP inhibitor,Danicopan,fda_cyp_transporter_table,2026-05-29
+danicopan,DB15401,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP inhibitor,Danicopan,fda_cyp_transporter_table,2026-05-29
+darifenacin,DB00496,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Darifenacin,fda_cyp_transporter_table,2026-05-29
+darolutamide,DB12941,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP; OATP1B1; OATP1B3 inhibitor,Darolutamide,fda_cyp_transporter_table,2026-05-29
+darolutamide,DB12941,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,BCRP; OATP1B1; OATP1B3 inhibitor,Darolutamide,fda_cyp_transporter_table,2026-05-29
+darolutamide,DB12941,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,BCRP; OATP1B1; OATP1B3 inhibitor,Darolutamide,fda_cyp_transporter_table,2026-05-29
+darunavir,DB01264,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Darunavir,fda_cyp_transporter_table,2026-05-29
+dasatinib,DB01254,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Dasatinib,fda_cyp_transporter_table,2026-05-29
+deferasirox,DB01609,inhibitor,moderate,2C8,CYP2C8,CYP,CYP Mod INH,2C8 moderate inhibitor,Deferasirox,fda_cyp_transporter_table,2026-05-29
+desipramine,DB01151,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Desipramine,fda_cyp_transporter_table,2026-05-29
+desloratadine,DB00967,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 moderately sensitive substrate,Desloratadine,fda_cyp_transporter_table,2026-05-29
+dextromethorphan,DB00514,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Dextromethorphan,fda_cyp_transporter_table,2026-05-29
+diazepam,DB00829,substrate,moderate_sensitive,2C19,CYP2C19,CYP,CYP Mod SENS SUB,2C19 moderate sensitive substrate,Diazepam,fda_cyp_transporter_table,2026-05-29
+digoxin,DB00390,substrate,,P-gp,ABCB1,P-gp,TRNSP SUB,P-gp substrate,Digoxin,fda_cyp_transporter_table,2026-05-29
+diltiazem,DB00343,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Diltiazem,fda_cyp_transporter_table,2026-05-29
+diosmin,DB08995,inhibitor,weak,2C9,CYP2C9,CYP,CYP WK INH,2C9 weak inhibitor,Diosmin,fda_cyp_transporter_table,2026-05-29
+disulfiram,DB00822,inhibitor,weak,2C9,CYP2C9,CYP,CYP WK INH,2C9 weak inhibitor,Disulfiram,fda_cyp_transporter_table,2026-05-29
+docetaxel,DB01248,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Docetaxel,fda_cyp_transporter_table,2026-05-29
+docetaxel,DB01248,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Docetaxel,fda_cyp_transporter_table,2026-05-29
+dolutegravir,DB08930,inhibitor,,OCT2,OCT2,OCT,TRNSP INH,OCT2 inhibitor,Dolutegravir,fda_cyp_transporter_table,2026-05-29
+dronedarone,DB04855,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Dronedarone,fda_cyp_transporter_table,2026-05-29
+dronedarone,DB04855,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Dronedarone,fda_cyp_transporter_table,2026-05-29
+dronedarone,DB04855,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Dronedarone,fda_cyp_transporter_table,2026-05-29
+duloxetine,DB00476,inhibitor,moderate,2D6,CYP2D6,CYP,CYP Mod INH,2D6 moderate inhibitor,Duloxetine,fda_cyp_transporter_table,2026-05-29
+duloxetine,DB00476,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Duloxetine,fda_cyp_transporter_table,2026-05-29
+edoxaban,DB09075,substrate,,P-gp,ABCB1,P-gp,TRNSP SUB,P-gp substrate,Edoxaban,fda_cyp_transporter_table,2026-05-29
+efavirenz,DB00625,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A; 2B6; 2C19 moderate inducer,Efavirenz,fda_cyp_transporter_table,2026-05-29
+efavirenz,DB00625,inducer,moderate,2B6,CYP2B6,CYP,CYP Mod IND,3A; 2B6; 2C19 moderate inducer,Efavirenz,fda_cyp_transporter_table,2026-05-29
+efavirenz,DB00625,inducer,moderate,2C19,CYP2C19,CYP,CYP Mod IND,3A; 2B6; 2C19 moderate inducer,Efavirenz,fda_cyp_transporter_table,2026-05-29
+efavirenz,DB00625,substrate,moderate_sensitive,2B6,CYP2B6,CYP,CYP Mod SENS SUB,2B6 moderate sensitive substrate,Efavirenz,fda_cyp_transporter_table,2026-05-29
+elagolix,DB11979,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Elagolix,fda_cyp_transporter_table,2026-05-29
+elagolix,DB11979,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Elagolix,fda_cyp_transporter_table,2026-05-29
+elagolix,DB11979,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Elagolix,fda_cyp_transporter_table,2026-05-29
+eletriptan,DB00216,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Eletriptan,fda_cyp_transporter_table,2026-05-29
+eliglustat,DB09039,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Eliglustat,fda_cyp_transporter_table,2026-05-29
+eliglustat,DB09039,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Eliglustat,fda_cyp_transporter_table,2026-05-29
+eltrombopag,DB06210,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Eltrombopag,fda_cyp_transporter_table,2026-05-29
+elvitegravir and ritonavir,,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,,fda_cyp_transporter_table,2026-05-29
+Entrectinib,DB11986,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Entrectinib,fda_cyp_transporter_table,2026-05-29
+Entrectinib,DB11986,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Entrectinib,fda_cyp_transporter_table,2026-05-29
+enzalutamide,DB08899,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,Enzalutamide,fda_cyp_transporter_table,2026-05-29
+enzalutamide,DB08899,inducer,moderate,2C9,CYP2C9,CYP,CYP Mod IND,2C9; 2C19 moderate inducer,Enzalutamide,fda_cyp_transporter_table,2026-05-29
+enzalutamide,DB08899,inducer,moderate,2C19,CYP2C19,CYP,CYP Mod IND,2C9; 2C19 moderate inducer,Enzalutamide,fda_cyp_transporter_table,2026-05-29
+eplerenone,DB00700,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Eplerenone,fda_cyp_transporter_table,2026-05-29
+erythromycin,DB00199,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Erythromycin,fda_cyp_transporter_table,2026-05-29
+erythromycin,DB00199,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Erythromycin,fda_cyp_transporter_table,2026-05-29
+escitalopram,DB01175,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Escitalopram,fda_cyp_transporter_table,2026-05-29
+etravirine,DB06414,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Etravirine,fda_cyp_transporter_table,2026-05-29
+everolimus,DB01590,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Everolimus,fda_cyp_transporter_table,2026-05-29
+famotidine,DB00927,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Famotidine,fda_cyp_transporter_table,2026-05-29
+febuxostat,DB04854,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Febuxostat,fda_cyp_transporter_table,2026-05-29
+felbamate,DB00949,inhibitor,moderate,2C19,CYP2C19,CYP,CYP Mod INH,2C19 moderate inhibitor,Felbamate,fda_cyp_transporter_table,2026-05-29
+felodipine,DB01023,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Felodipine,fda_cyp_transporter_table,2026-05-29
+fexofenadine,DB00950,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3; P-gp substrate,Fexofenadine,fda_cyp_transporter_table,2026-05-29
+fexofenadine,DB00950,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3; P-gp substrate,Fexofenadine,fda_cyp_transporter_table,2026-05-29
+fexofenadine,DB00950,substrate,,P-gp,ABCB1,P-gp,TRNSP SUB,OATP1B1; OATP1B3; P-gp substrate,Fexofenadine,fda_cyp_transporter_table,2026-05-29
+fezolinetant,DB15669,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Fezolinetant,fda_cyp_transporter_table,2026-05-29
+fluconazole,DB00196,inhibitor,strong,2C19,CYP2C19,CYP,CYP Strg INH,2C19 strong inhibitor,Fluconazole,fda_cyp_transporter_table,2026-05-29
+fluconazole,DB00196,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A; 2C9 moderate inhibitor,Fluconazole,fda_cyp_transporter_table,2026-05-29
+fluconazole,DB00196,inhibitor,moderate,2C9,CYP2C9,CYP,CYP Mod INH,3A; 2C9 moderate inhibitor,Fluconazole,fda_cyp_transporter_table,2026-05-29
+fluoxetine,DB00472,inhibitor,strong,2C19,CYP2C19,CYP,CYP Strg INH,2C19; 2D6 strong inhibitor,Fluoxetine,fda_cyp_transporter_table,2026-05-29
+fluoxetine,DB00472,inhibitor,strong,2D6,CYP2D6,CYP,CYP Strg INH,2C19; 2D6 strong inhibitor,Fluoxetine,fda_cyp_transporter_table,2026-05-29
+fluvastatin,DB01095,inhibitor,weak,2C9,CYP2C9,CYP,CYP WK INH,2C9 weak inhibitor,Fluvastatin,fda_cyp_transporter_table,2026-05-29
+fluvoxamine,DB00176,inhibitor,strong,1A2,CYP1A2,CYP,CYP Strg INH,1A2; 2C19 strong inhibitor,Fluvoxamine,fda_cyp_transporter_table,2026-05-29
+fluvoxamine,DB00176,inhibitor,strong,2C19,CYP2C19,CYP,CYP Strg INH,1A2; 2C19 strong inhibitor,Fluvoxamine,fda_cyp_transporter_table,2026-05-29
+fluvoxamine,DB00176,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A; 2C9; 2D6 weak inhibitor,Fluvoxamine,fda_cyp_transporter_table,2026-05-29
+fluvoxamine,DB00176,inhibitor,weak,2C9,CYP2C9,CYP,CYP WK INH,3A; 2C9; 2D6 weak inhibitor,Fluvoxamine,fda_cyp_transporter_table,2026-05-29
+fluvoxamine,DB00176,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,3A; 2C9; 2D6 weak inhibitor,Fluvoxamine,fda_cyp_transporter_table,2026-05-29
+fosaprepitant,DB06717,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Fosaprepitant,fda_cyp_transporter_table,2026-05-29
+fostamatinib,DB12010,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Fostamatinib,fda_cyp_transporter_table,2026-05-29
+fostamatinib,DB12010,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP inhibitor,Fostamatinib,fda_cyp_transporter_table,2026-05-29
+fostamatinib,DB12010,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP inhibitor,Fostamatinib,fda_cyp_transporter_table,2026-05-29
+furosemide,DB00695,substrate,,OAT1,OAT1,OAT,TRNSP SUB,OAT1; OAT3 substrate,Furosemide,fda_cyp_transporter_table,2026-05-29
+furosemide,DB00695,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT1; OAT3 substrate,Furosemide,fda_cyp_transporter_table,2026-05-29
+gemfibrozil,DB01241,inhibitor,strong,2C8,CYP2C8,CYP,CYP Strg INH,2C8 strong inhibitor,Gemfibrozil,fda_cyp_transporter_table,2026-05-29
+gemfibrozil,DB01241,inhibitor,,OAT3,OAT3,OAT,TRNSP INH,OAT3; OATP1B1; OATP1B3 inhibitor,Gemfibrozil,fda_cyp_transporter_table,2026-05-29
+gemfibrozil,DB01241,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,OAT3; OATP1B1; OATP1B3 inhibitor,Gemfibrozil,fda_cyp_transporter_table,2026-05-29
+gemfibrozil,DB01241,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,OAT3; OATP1B1; OATP1B3 inhibitor,Gemfibrozil,fda_cyp_transporter_table,2026-05-29
+glimepiride,DB00222,substrate,moderate_sensitive,2C9,CYP2C9,CYP,CYP Mod SENS SUB,2C9 moderate sensitive substrate,Glimepiride,fda_cyp_transporter_table,2026-05-29
+glyburide,DB01016,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Glyburide,fda_cyp_transporter_table,2026-05-29
+glyburide,DB01016,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Glyburide,fda_cyp_transporter_table,2026-05-29
+grapefruit juice,,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,,fda_cyp_transporter_table,2026-05-29
+ibrutinib,DB09053,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Ibrutinib,fda_cyp_transporter_table,2026-05-29
+idelalisib,DB09054,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Idelalisib,fda_cyp_transporter_table,2026-05-29
+imatinib,DB00619,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Imatinib,fda_cyp_transporter_table,2026-05-29
+imipramine,DB00458,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Imipramine,fda_cyp_transporter_table,2026-05-29
+indinavir,DB00224,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Indinavir,fda_cyp_transporter_table,2026-05-29
+indinavir and ritonavir,,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,,fda_cyp_transporter_table,2026-05-29
+isavuconazole,DB11633,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Isavuconazole,fda_cyp_transporter_table,2026-05-29
+isavuconazole,DB11633,inducer,weak,2B6,CYP2B6,CYP,CYP WK IND,2B6 weak inducer,Isavuconazole,fda_cyp_transporter_table,2026-05-29
+isavuconazole,DB11633,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Isavuconazole,fda_cyp_transporter_table,2026-05-29
+isavuconazole,DB11633,inhibitor,,OCT2,OCT2,OCT,TRNSP INH,OCT2; MATE1; MATE2-K inhibitor,Isavuconazole,fda_cyp_transporter_table,2026-05-29
+isavuconazole,DB11633,inhibitor,,MATE1,SLC47A1,MATE,TRNSP INH,OCT2; MATE1; MATE2-K inhibitor,Isavuconazole,fda_cyp_transporter_table,2026-05-29
+isavuconazole,DB11633,inhibitor,,MATE2-K,SLC47A2,MATE,TRNSP INH,OCT2; MATE1; MATE2-K inhibitor,Isavuconazole,fda_cyp_transporter_table,2026-05-29
+istradefylline,DB11757,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Istradefylline,fda_cyp_transporter_table,2026-05-29
+itraconazole,DB01167,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Itraconazole,fda_cyp_transporter_table,2026-05-29
+itraconazole,DB01167,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Itraconazole,fda_cyp_transporter_table,2026-05-29
+ivabradine,DB09083,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Ivabradine,fda_cyp_transporter_table,2026-05-29
+ivacaftor,DB08820,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Ivacaftor,fda_cyp_transporter_table,2026-05-29
+ivosidenib,DB14568,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,Ivosidenib,fda_cyp_transporter_table,2026-05-29
+ketoconazole,DB01026,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Ketoconazole,fda_cyp_transporter_table,2026-05-29
+ketoconazole,DB01026,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Ketoconazole,fda_cyp_transporter_table,2026-05-29
+labetalol,DB00598,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Labetalol,fda_cyp_transporter_table,2026-05-29
+lansoprazole,DB00448,substrate,moderate_sensitive,2C19,CYP2C19,CYP,CYP Mod SENS SUB,2C19 moderate sensitive substrate,Lansoprazole,fda_cyp_transporter_table,2026-05-29
+lapatinib,DB01259,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Lapatinib,fda_cyp_transporter_table,2026-05-29
+Larotrectinib,DB14723,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Larotrectinib,fda_cyp_transporter_table,2026-05-29
+Larotrectinib,DB14723,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Larotrectinib,fda_cyp_transporter_table,2026-05-29
+Lazertinib,DB16216,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Lazertinib,fda_cyp_transporter_table,2026-05-29
+Lazertinib,DB16216,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Lazertinib,fda_cyp_transporter_table,2026-05-29
+lemborexant,DB11951,inducer,weak,2B6,CYP2B6,CYP,CYP WK IND,2B6 weak inducer,Lemborexant,fda_cyp_transporter_table,2026-05-29
+lemborexant,DB11951,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Lemborexant,fda_cyp_transporter_table,2026-05-29
+leniolisib,DB16217,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Leniolisib,fda_cyp_transporter_table,2026-05-29
+leniolisib,DB16217,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP; OATP1B inhibitor,Leniolisib,fda_cyp_transporter_table,2026-05-29
+leniolisib,DB16217,inhibitor,,OATP1B,OATP1B,OATP,TRNSP INH,BCRP; OATP1B inhibitor,Leniolisib,fda_cyp_transporter_table,2026-05-29
+lomitapide,DB08827,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Lomitapide,fda_cyp_transporter_table,2026-05-29
+lomitapide,DB08827,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Lomitapide,fda_cyp_transporter_table,2026-05-29
+Loperamide,DB00836,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 and 3A moderately sensitive substrate,Loperamide,fda_cyp_transporter_table,2026-05-29
+Loperamide,DB00836,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,2C8 and 3A moderately sensitive substrate,Loperamide,fda_cyp_transporter_table,2026-05-29
+Loperamide,DB00836,substrate,,P-gp,ABCB1,P-gp,TRNSP SUB,P-gp transporter substrate,Loperamide,fda_cyp_transporter_table,2026-05-29
+lopinavir and ritonavir,,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,,fda_cyp_transporter_table,2026-05-29
+lopinavir and ritonavir,,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+lopinavir and ritonavir,,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,P-gp; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+lopinavir and ritonavir,,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,P-gp; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+lorcaserin,DB04871,inhibitor,moderate,2D6,CYP2D6,CYP,CYP Mod INH,2D6 moderate inhibitor,Lorcaserin,fda_cyp_transporter_table,2026-05-29
+lorlatinib,DB12130,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Lorlatinib,fda_cyp_transporter_table,2026-05-29
+lorlatinib,DB12130,inducer,weak,2B6,CYP2B6,CYP,CYP WK IND,2B6; 2C9 weak inducer,Lorlatinib,fda_cyp_transporter_table,2026-05-29
+lorlatinib,DB12130,inducer,weak,2C9,CYP2C9,CYP,CYP WK IND,2B6; 2C9 weak inducer,Lorlatinib,fda_cyp_transporter_table,2026-05-29
+lovastatin,DB00227,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Lovastatin,fda_cyp_transporter_table,2026-05-29
+lovastatin,DB00227,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1 substrate,Lovastatin,fda_cyp_transporter_table,2026-05-29
+lumacaftor and ivacaftor,,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,,fda_cyp_transporter_table,2026-05-29
+lurasidone,DB08815,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Lurasidone,fda_cyp_transporter_table,2026-05-29
+maraviroc,DB04835,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Maraviroc,fda_cyp_transporter_table,2026-05-29
+melatonin,DB01065,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Melatonin,fda_cyp_transporter_table,2026-05-29
+metformin,DB00331,substrate,,MATE1,SLC47A1,MATE,TRNSP SUB,MATE1; MATE2-K; OCT2 substrate,Metformin,fda_cyp_transporter_table,2026-05-29
+metformin,DB00331,substrate,,MATE2-K,SLC47A2,MATE,TRNSP SUB,MATE1; MATE2-K; OCT2 substrate,Metformin,fda_cyp_transporter_table,2026-05-29
+metformin,DB00331,substrate,,OCT2,OCT2,OCT,TRNSP SUB,MATE1; MATE2-K; OCT2 substrate,Metformin,fda_cyp_transporter_table,2026-05-29
+methotrexate,DB00563,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Methotrexate,fda_cyp_transporter_table,2026-05-29
+methoxsalen,DB00553,inhibitor,moderate,1A2,CYP1A2,CYP,CYP Mod INH,1A2 moderate inhibitor,Methoxsalen,fda_cyp_transporter_table,2026-05-29
+metoprolol,DB00264,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Metoprolol,fda_cyp_transporter_table,2026-05-29
+mexiletine,DB00379,inhibitor,moderate,1A2,CYP1A2,CYP,CYP Mod INH,1A2 moderate inhibitor,Mexiletine,fda_cyp_transporter_table,2026-05-29
+miconazole,DB01110,inhibitor,moderate,2C9,CYP2C9,CYP,CYP Mod INH,2C9 moderate inhibitor,Miconazole,fda_cyp_transporter_table,2026-05-29
+midazolam,DB00683,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Midazolam,fda_cyp_transporter_table,2026-05-29
+mirabegron,DB08893,inhibitor,moderate,2D6,CYP2D6,CYP,CYP Mod INH,2D6 moderate inhibitor,Mirabegron,fda_cyp_transporter_table,2026-05-29
+mitotane,DB00648,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,Mitotane,fda_cyp_transporter_table,2026-05-29
+mobocertinib,DB16390,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Mobocertinib,fda_cyp_transporter_table,2026-05-29
+mobocertinib,DB16390,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Mobocertinib,fda_cyp_transporter_table,2026-05-29
+modafinil,DB00745,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Modafinil,fda_cyp_transporter_table,2026-05-29
+momelotinib,DB11763,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Momelotinib,fda_cyp_transporter_table,2026-05-29
+montelukast,DB00471,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 moderate sensitive substrate,Montelukast,fda_cyp_transporter_table,2026-05-29
+naloxegol,DB09049,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Naloxegol,fda_cyp_transporter_table,2026-05-29
+nebivolol,DB04861,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Nebivolol,fda_cyp_transporter_table,2026-05-29
+nefazodone,DB01149,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Nefazodone,fda_cyp_transporter_table,2026-05-29
+nelfinavir,DB00220,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Nelfinavir,fda_cyp_transporter_table,2026-05-29
+nevirapine,DB00238,inducer,weak,2B6,CYP2B6,CYP,CYP WK IND,2B6 weak inducer,Nevirapine,fda_cyp_transporter_table,2026-05-29
+nisoldipine,DB00401,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Nisoldipine,fda_cyp_transporter_table,2026-05-29
+nortriptyline,DB00540,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Nortriptyline,fda_cyp_transporter_table,2026-05-29
+omeprazole,DB00338,inhibitor,weak,2C19,CYP2C19,CYP,CYP WK INH,2C19 weak inhibitor,Omeprazole,fda_cyp_transporter_table,2026-05-29
+omeprazole,DB00338,substrate,sensitive,2C19,CYP2C19,CYP,CYP SENS SUB,2C19 sensitive substrate,Omeprazole,fda_cyp_transporter_table,2026-05-29
+oral contraceptives,,inhibitor,moderate,1A2,CYP1A2,CYP,CYP Mod INH,1A2 moderate inhibitor,,fda_cyp_transporter_table,2026-05-29
+oseltamivir carboxylate,DB02600,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Oseltamivir acid,fda_cyp_transporter_table,2026-05-29
+oteseconazole,DB13055,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Oteseconazole,fda_cyp_transporter_table,2026-05-29
+paclitaxel,DB01229,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Paclitaxel,fda_cyp_transporter_table,2026-05-29
+paclitaxel,DB01229,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Paclitaxel,fda_cyp_transporter_table,2026-05-29
+paritaprevir and ritonavir and (ombitasvir and/or dasabuvir),,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,,fda_cyp_transporter_table,2026-05-29
+paroxetine,DB00715,inhibitor,strong,2D6,CYP2D6,CYP,CYP Strg INH,2D6 strong inhibitor,Paroxetine,fda_cyp_transporter_table,2026-05-29
+peginterferon alpha-2a,,inhibitor,weak,1A2,CYP1A2,CYP,CYP WK INH,1A2 weak inhibitor,,fda_cyp_transporter_table,2026-05-29
+penicillin G,DB01053,substrate,,OAT3,OAT3,OAT,TRNSP SUB,OAT3 substrate,Benzylpenicillin,fda_cyp_transporter_table,2026-05-29
+perphenazine,DB00850,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Perphenazine,fda_cyp_transporter_table,2026-05-29
+pexidartinib,DB12978,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Pexidartinib,fda_cyp_transporter_table,2026-05-29
+phenobarbital,DB01174,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Phenobarbital,fda_cyp_transporter_table,2026-05-29
+phenytoin,DB00252,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,Phenytoin,fda_cyp_transporter_table,2026-05-29
+phenytoin,DB00252,inducer,moderate,1A2,CYP1A2,CYP,CYP Mod IND,1A2; 2C19 moderate inducer,Phenytoin,fda_cyp_transporter_table,2026-05-29
+phenytoin,DB00252,inducer,moderate,2C19,CYP2C19,CYP,CYP Mod IND,1A2; 2C19 moderate inducer,Phenytoin,fda_cyp_transporter_table,2026-05-29
+phenytoin,DB00252,substrate,moderate_sensitive,2C9,CYP2C9,CYP,CYP Mod SENS SUB,2C9 moderate sensitive substrate,Phenytoin,fda_cyp_transporter_table,2026-05-29
+pimozide,DB01100,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 and 3A moderately sensitive substrate,Pimozide,fda_cyp_transporter_table,2026-05-29
+pimozide,DB01100,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,2D6 and 3A moderately sensitive substrate,Pimozide,fda_cyp_transporter_table,2026-05-29
+pioglitazone,DB01132,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 moderate sensitive substrate,Pioglitazone,fda_cyp_transporter_table,2026-05-29
+piperine,DB12582,inhibitor,moderate,2C9,CYP2C9,CYP,CYP Mod INH,2C9 moderate inhibitor,Piperine,fda_cyp_transporter_table,2026-05-29
+piperine,DB12582,inhibitor,weak,1A2,CYP1A2,CYP,CYP WK INH,1A2 weak inhibitor,Piperine,fda_cyp_transporter_table,2026-05-29
+pirfenidone,DB04951,substrate,moderate_sensitive,1A2,CYP1A2,CYP,CYP Mod SENS SUB,1A2 moderate sensitive substrate,Pirfenidone,fda_cyp_transporter_table,2026-05-29
+Pirtobrutinib,,inhibitor,moderate,2C8,CYP2C8,CYP,CYP Mod INH,2C8 moderate inhibitor,,fda_cyp_transporter_table,2026-05-29
+Pirtobrutinib,,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A and 2C19 weak inhibitor,,fda_cyp_transporter_table,2026-05-29
+Pirtobrutinib,,inhibitor,weak,2C19,CYP2C19,CYP,CYP WK INH,3A and 2C19 weak inhibitor,,fda_cyp_transporter_table,2026-05-29
+Pirtobrutinib,,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP and P-gp transporters inhibitor,,fda_cyp_transporter_table,2026-05-29
+Pirtobrutinib,,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,BCRP and P-gp transporters inhibitor,,fda_cyp_transporter_table,2026-05-29
+pitavastatin,DB08860,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Pitavastatin,fda_cyp_transporter_table,2026-05-29
+pitavastatin,DB08860,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Pitavastatin,fda_cyp_transporter_table,2026-05-29
+posaconazole,DB01263,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Posaconazole,fda_cyp_transporter_table,2026-05-29
+Pralsetinib,DB15822,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Pralsetinib,fda_cyp_transporter_table,2026-05-29
+pravastatin,DB00175,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Pravastatin,fda_cyp_transporter_table,2026-05-29
+pravastatin,DB00175,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Pravastatin,fda_cyp_transporter_table,2026-05-29
+primidone,DB00794,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Primidone,fda_cyp_transporter_table,2026-05-29
+probenecid,DB01032,inhibitor,,OAT1,OAT1,OAT,TRNSP INH,OAT1; OAT3 inhibitor,Probenecid,fda_cyp_transporter_table,2026-05-29
+probenecid,DB01032,inhibitor,,OAT3,OAT3,OAT,TRNSP INH,OAT1; OAT3 inhibitor,Probenecid,fda_cyp_transporter_table,2026-05-29
+propafenone,DB01182,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Propafenone,fda_cyp_transporter_table,2026-05-29
+propafenone,DB01182,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Propafenone,fda_cyp_transporter_table,2026-05-29
+propranolol,DB00571,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Propranolol,fda_cyp_transporter_table,2026-05-29
+pyrimethamine,DB00205,inhibitor,,MATE1,SLC47A1,MATE,TRNSP INH,MATE1; MATE2-K inhibitor,Pyrimethamine,fda_cyp_transporter_table,2026-05-29
+pyrimethamine,DB00205,inhibitor,,MATE2-K,SLC47A2,MATE,TRNSP INH,MATE1; MATE2-K inhibitor,Pyrimethamine,fda_cyp_transporter_table,2026-05-29
+quetiapine,DB01224,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Quetiapine,fda_cyp_transporter_table,2026-05-29
+quinidine,DB00908,inhibitor,strong,2D6,CYP2D6,CYP,CYP Strg INH,2D6 strong inhibitor,Quinidine,fda_cyp_transporter_table,2026-05-29
+quinidine,DB00908,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Quinidine,fda_cyp_transporter_table,2026-05-29
+R-venlafaxine,,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+rabeprazole,DB01129,substrate,moderate_sensitive,2C19,CYP2C19,CYP,CYP Mod SENS SUB,2C19 moderate sensitive substrate,Rabeprazole,fda_cyp_transporter_table,2026-05-29
+ramelteon,DB00980,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Ramelteon,fda_cyp_transporter_table,2026-05-29
+ranitidine,DB00863,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Ranitidine,fda_cyp_transporter_table,2026-05-29
+ranolazine,DB00243,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Ranolazine,fda_cyp_transporter_table,2026-05-29
+ranolazine,DB00243,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp ; OCT2; MATE1; MATE2-K inhibitor,Ranolazine,fda_cyp_transporter_table,2026-05-29
+ranolazine,DB00243,inhibitor,,OCT2,OCT2,OCT,TRNSP INH,P-gp ; OCT2; MATE1; MATE2-K inhibitor,Ranolazine,fda_cyp_transporter_table,2026-05-29
+ranolazine,DB00243,inhibitor,,MATE1,SLC47A1,MATE,TRNSP INH,P-gp ; OCT2; MATE1; MATE2-K inhibitor,Ranolazine,fda_cyp_transporter_table,2026-05-29
+ranolazine,DB00243,inhibitor,,MATE2-K,SLC47A2,MATE,TRNSP INH,P-gp ; OCT2; MATE1; MATE2-K inhibitor,Ranolazine,fda_cyp_transporter_table,2026-05-29
+repaglinide,DB00912,substrate,sensitive,2C8,CYP2C8,CYP,CYP SENS SUB,2C8 sensitive substrate,Repaglinide,fda_cyp_transporter_table,2026-05-29
+repaglinide,DB00912,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Repaglinide,fda_cyp_transporter_table,2026-05-29
+repaglinide,DB00912,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Repaglinide,fda_cyp_transporter_table,2026-05-29
+resmetirom,,inhibitor,weak,2C8,CYP2C8,CYP,CYP WK INH,2C8 weak inhibitor,,fda_cyp_transporter_table,2026-05-29
+resmetirom,,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 moderately sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+resmetirom,,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP and OATP1B transporters inhibitor,,fda_cyp_transporter_table,2026-05-29
+resmetirom,,inhibitor,,OATP1B,OATP1B,OATP,TRNSP INH,BCRP and OATP1B transporters inhibitor,,fda_cyp_transporter_table,2026-05-29
+resmetirom,,substrate,,OATP1B,OATP1B,OATP,TRNSP SUB,OATP1B transporter substrate,,fda_cyp_transporter_table,2026-05-29
+Repotrectinib,,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,,fda_cyp_transporter_table,2026-05-29
+Repotrectinib,,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A; 2C19 strong inducer,Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inducer,strong,2C19,CYP2C19,CYP,CYP Strg IND,3A; 2C19 strong inducer,Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inducer,moderate,1A2,CYP1A2,CYP,CYP Mod IND,"1A2, 2B6; 2C8; 2C9 moderate inducer",Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inducer,moderate,2B6,CYP2B6,CYP,CYP Mod IND,"1A2, 2B6; 2C8; 2C9 moderate inducer",Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inducer,moderate,2C8,CYP2C8,CYP,CYP Mod IND,"1A2, 2B6; 2C8; 2C9 moderate inducer",Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inducer,moderate,2C9,CYP2C9,CYP,CYP Mod IND,"1A2, 2B6; 2C8; 2C9 moderate inducer",Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,OATP1B1 13 ; OATP1B3 13 inhibitor,Rifampicin,fda_cyp_transporter_table,2026-05-29
+rifampin,DB01045,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,OATP1B1 13 ; OATP1B3 13 inhibitor,Rifampicin,fda_cyp_transporter_table,2026-05-29
+rilpivirine,DB08864,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Rilpivirine,fda_cyp_transporter_table,2026-05-29
+ritonavir,DB00503,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Ritonavir,fda_cyp_transporter_table,2026-05-29
+ritonavir,DB00503,inducer,weak,2B6,CYP2B6,CYP,CYP WK IND,2B6; 2C9; 2C19 weak inducer,Ritonavir,fda_cyp_transporter_table,2026-05-29
+ritonavir,DB00503,inducer,weak,2C9,CYP2C9,CYP,CYP WK IND,2B6; 2C9; 2C19 weak inducer,Ritonavir,fda_cyp_transporter_table,2026-05-29
+ritonavir,DB00503,inducer,weak,2C19,CYP2C19,CYP,CYP WK IND,2B6; 2C9; 2C19 weak inducer,Ritonavir,fda_cyp_transporter_table,2026-05-29
+rivaroxaban,DB06228,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Rivaroxaban,fda_cyp_transporter_table,2026-05-29
+rolapitant,DB09291,inhibitor,moderate,2D6,CYP2D6,CYP,CYP Mod INH,2D6 moderate inhibitor,Rolapitant,fda_cyp_transporter_table,2026-05-29
+rolapitant,DB09291,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP inhibitor,Rolapitant,fda_cyp_transporter_table,2026-05-29
+rolapitant,DB09291,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP inhibitor,Rolapitant,fda_cyp_transporter_table,2026-05-29
+rosiglitazone,DB00412,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 moderate sensitive substrate,Rosiglitazone,fda_cyp_transporter_table,2026-05-29
+rosuvastatin,DB01098,substrate,,BCRP,ABCG2,BCRP,TRNSP SUB,BCRP; OATP1B1; OATP1B3 substrate,Rosuvastatin,fda_cyp_transporter_table,2026-05-29
+rosuvastatin,DB01098,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,BCRP; OATP1B1; OATP1B3 substrate,Rosuvastatin,fda_cyp_transporter_table,2026-05-29
+rosuvastatin,DB01098,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,BCRP; OATP1B1; OATP1B3 substrate,Rosuvastatin,fda_cyp_transporter_table,2026-05-29
+rufinamide,DB06201,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Rufinamide,fda_cyp_transporter_table,2026-05-29
+S-mephenytoin,,substrate,sensitive,2C19,CYP2C19,CYP,CYP SENS SUB,2C19 sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+S-venlafaxine,,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+saquinavir,DB01232,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Saquinavir,fda_cyp_transporter_table,2026-05-29
+saquinavir and ritonavir,,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,,fda_cyp_transporter_table,2026-05-29
+saquinavir and ritonavir,,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,,fda_cyp_transporter_table,2026-05-29
+selexipag,DB11362,substrate,sensitive,2C8,CYP2C8,CYP,CYP SENS SUB,2C8 sensitive substrate,Selexipag,fda_cyp_transporter_table,2026-05-29
+Selpercatinib,DB15685,inhibitor,moderate,2C8,CYP2C8,CYP,CYP Mod INH,2C8 moderate inhibitor,Selpercatinib,fda_cyp_transporter_table,2026-05-29
+Selpercatinib,DB15685,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Selpercatinib,fda_cyp_transporter_table,2026-05-29
+Selpercatinib,DB15685,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Selpercatinib,fda_cyp_transporter_table,2026-05-29
+sertraline,DB01104,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Sertraline,fda_cyp_transporter_table,2026-05-29
+sevabertinib,,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,,fda_cyp_transporter_table,2026-05-29
+sevabertinib,,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+sildenafil,DB00203,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Sildenafil,fda_cyp_transporter_table,2026-05-29
+simvastatin,DB00641,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Simvastatin,fda_cyp_transporter_table,2026-05-29
+simvastatin,DB00641,substrate,,OATP1B1,SLCO1B1,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Simvastatin,fda_cyp_transporter_table,2026-05-29
+simvastatin,DB00641,substrate,,OATP1B3,SLCO1B3,OATP,TRNSP SUB,OATP1B1; OATP1B3 substrate,Simvastatin,fda_cyp_transporter_table,2026-05-29
+sirolimus,DB00877,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Sirolimus,fda_cyp_transporter_table,2026-05-29
+Sofosbuvir and Velpatasvir and Voxilaprevir,,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+Sofosbuvir and Velpatasvir and Voxilaprevir,,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+Sofosbuvir and Velpatasvir and Voxilaprevir,,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+Sofosbuvir and Velpatasvir and Voxilaprevir,,inhibitor,,OATP1B3,SLCO1B3,OATP,TRNSP INH,P-gp; BCRP; OATP1B1; OATP1B3 inhibitor,,fda_cyp_transporter_table,2026-05-29
+sotorasib,DB15569,inducer,moderate,3A,CYP3A,CYP,CYP Mod IND,3A moderate inducer,Sotorasib,fda_cyp_transporter_table,2026-05-29
+St. John’s wort,DB01323,inducer,strong,3A,CYP3A,CYP,CYP Strg IND,3A strong inducer,St. John's Wort,fda_cyp_transporter_table,2026-05-29
+sulfasalazine,DB00795,substrate,,BCRP,ABCG2,BCRP,TRNSP SUB,BCRP substrate,Sulfasalazine,fda_cyp_transporter_table,2026-05-29
+tacrolimus,DB00864,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Tacrolimus,fda_cyp_transporter_table,2026-05-29
+tadalafil,DB00820,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderate sensitive substrate,Tadalafil,fda_cyp_transporter_table,2026-05-29
+taletrectinib,,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,,fda_cyp_transporter_table,2026-05-29
+tasimelteon,DB09071,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Tasimelteon,fda_cyp_transporter_table,2026-05-29
+Tazemetostat,DB12887,inhibitor,weak,2C8,CYP2C8,CYP,CYP WK INH,2C8 weak inhibitor,Tazemetostat,fda_cyp_transporter_table,2026-05-29
+Tazemetostat,DB12887,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Tazemetostat,fda_cyp_transporter_table,2026-05-29
+Tazemetostat,DB12887,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Tazemetostat,fda_cyp_transporter_table,2026-05-29
+telithromycin,DB00976,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Telithromycin,fda_cyp_transporter_table,2026-05-29
+tenofovir,DB14126,inhibitor,weak,2B6,CYP2B6,CYP,CYP WK INH,2B6 weak inhibitor,Tenofovir,fda_cyp_transporter_table,2026-05-29
+tenofovir,DB14126,substrate,,OAT1,OAT1,OAT,TRNSP SUB,OAT1 substrate,Tenofovir,fda_cyp_transporter_table,2026-05-29
+terbinafine,DB00857,inhibitor,strong,2D6,CYP2D6,CYP,CYP Strg INH,2D6 strong inhibitor,Terbinafine,fda_cyp_transporter_table,2026-05-29
+teriflunomide,DB08880,inhibitor,moderate,2C8,CYP2C8,CYP,CYP Mod INH,2C8 moderate inhibitor,Teriflunomide,fda_cyp_transporter_table,2026-05-29
+teriflunomide,DB08880,inducer,moderate,1A2,CYP1A2,CYP,CYP Mod IND,1A2 moderate inducer,Teriflunomide,fda_cyp_transporter_table,2026-05-29
+teriflunomide,DB08880,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP; OATP1B1 inhibitor; OAT3 inhibitor,Teriflunomide,fda_cyp_transporter_table,2026-05-29
+teriflunomide,DB08880,inhibitor,,OATP1B1,SLCO1B1,OATP,TRNSP INH,BCRP; OATP1B1 inhibitor; OAT3 inhibitor,Teriflunomide,fda_cyp_transporter_table,2026-05-29
+teriflunomide,DB08880,inhibitor,,OAT3,OAT3,OAT,TRNSP INH,BCRP; OATP1B1 inhibitor; OAT3 inhibitor,Teriflunomide,fda_cyp_transporter_table,2026-05-29
+theophylline,DB00277,substrate,moderate_sensitive,1A2,CYP1A2,CYP,CYP Mod SENS SUB,1A2 moderate sensitive substrate,Theophylline,fda_cyp_transporter_table,2026-05-29
+ticagrelor,DB08816,inhibitor,weak,3A,CYP3A,CYP,CYP WK INH,3A weak inhibitor,Ticagrelor,fda_cyp_transporter_table,2026-05-29
+ticagrelor,DB08816,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Ticagrelor,fda_cyp_transporter_table,2026-05-29
+ticagrelor,DB08816,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,Ticagrelor,fda_cyp_transporter_table,2026-05-29
+ticlopidine,DB00208,inhibitor,strong,2C19,CYP2C19,CYP,CYP Strg INH,2C19 strong inhibitor,Ticlopidine,fda_cyp_transporter_table,2026-05-29
+ticlopidine,DB00208,inhibitor,weak,2B6,CYP2B6,CYP,CYP WK INH,2B6 weak inhibitor,Ticlopidine,fda_cyp_transporter_table,2026-05-29
+tipranavir,DB00932,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Tipranavir,fda_cyp_transporter_table,2026-05-29
+tipranavir and ritonavir,,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,,fda_cyp_transporter_table,2026-05-29
+tizanidine,DB00697,substrate,sensitive,1A2,CYP1A2,CYP,CYP SENS SUB,1A2 sensitive substrate,Tizanidine,fda_cyp_transporter_table,2026-05-29
+tobacco (smoking),,inducer,moderate,1A2,CYP1A2,CYP,CYP Mod IND,1A2 moderate inducer,,fda_cyp_transporter_table,2026-05-29
+tolbutamide,DB01124,substrate,moderate_sensitive,2C9,CYP2C9,CYP,CYP Mod SENS SUB,2C9 moderate sensitive substrate,Tolbutamide,fda_cyp_transporter_table,2026-05-29
+tolterodine,DB01036,substrate,sensitive,2D6,CYP2D6,CYP,CYP SENS SUB,2D6 sensitive substrate,Tolterodine,fda_cyp_transporter_table,2026-05-29
+tolvaptan,DB06212,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Tolvaptan,fda_cyp_transporter_table,2026-05-29
+tramadol,DB00193,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Tramadol,fda_cyp_transporter_table,2026-05-29
+triazolam,DB00897,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Triazolam,fda_cyp_transporter_table,2026-05-29
+trimethoprim,DB00440,inhibitor,weak,2C8,CYP2C8,CYP,CYP WK INH,2C8 weak inhibitor,Trimethoprim,fda_cyp_transporter_table,2026-05-29
+trimethoprim,DB00440,inhibitor,,MATE1,SLC47A1,MATE,TRNSP INH,MATE1; MATE2-K inhibitor,Trimethoprim,fda_cyp_transporter_table,2026-05-29
+trimethoprim,DB00440,inhibitor,,MATE2-K,SLC47A2,MATE,TRNSP INH,MATE1; MATE2-K inhibitor,Trimethoprim,fda_cyp_transporter_table,2026-05-29
+trimipramine,DB00726,substrate,moderate_sensitive,2D6,CYP2D6,CYP,CYP Mod SENS SUB,2D6 moderate sensitive substrate,Trimipramine,fda_cyp_transporter_table,2026-05-29
+tucatinib,DB11652,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Tucatinib,fda_cyp_transporter_table,2026-05-29
+tucatinib,DB11652,inhibitor,weak,2C8,CYP2C8,CYP,CYP WK INH,2C8 weak inhibitor,Tucatinib,fda_cyp_transporter_table,2026-05-29
+tucatinib,DB11652,substrate,moderate_sensitive,2C8,CYP2C8,CYP,CYP Mod SENS SUB,2C8 moderately sensitive substrate,Tucatinib,fda_cyp_transporter_table,2026-05-29
+tucatinib,DB11652,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp transporter inhibitor,Tucatinib,fda_cyp_transporter_table,2026-05-29
+vadadustat,DB12255,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP; OAT3 inhibitor,Vadadustat,fda_cyp_transporter_table,2026-05-29
+vadadustat,DB12255,inhibitor,,OAT3,OAT3,OAT,TRNSP INH,BCRP; OAT3 inhibitor,Vadadustat,fda_cyp_transporter_table,2026-05-29
+vandetanib,DB05294,inhibitor,,MATE1,SLC47A1,MATE,TRNSP INH,MATE1; MATE2-K inhibitor,Vandetanib,fda_cyp_transporter_table,2026-05-29
+vandetanib,DB05294,inhibitor,,MATE2-K,SLC47A2,MATE,TRNSP INH,MATE1; MATE2-K inhibitor,Vandetanib,fda_cyp_transporter_table,2026-05-29
+vardenafil,DB00862,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Vardenafil,fda_cyp_transporter_table,2026-05-29
+vemurafenib,DB08881,inhibitor,moderate,1A2,CYP1A2,CYP,CYP Mod INH,1A2 moderate inhibitor,Vemurafenib,fda_cyp_transporter_table,2026-05-29
+vemurafenib,DB08881,inhibitor,weak,2D6,CYP2D6,CYP,CYP WK INH,2D6 weak inhibitor,Vemurafenib,fda_cyp_transporter_table,2026-05-29
+vemurafenib,DB08881,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A weak inducer,Vemurafenib,fda_cyp_transporter_table,2026-05-29
+venetoclax,DB11581,substrate,sensitive,3A,CYP3A,CYP,CYP SENS SUB,3A sensitive substrate,Venetoclax,fda_cyp_transporter_table,2026-05-29
+verapamil,DB00661,inhibitor,moderate,3A,CYP3A,CYP,CYP Mod INH,3A moderate inhibitor,Verapamil,fda_cyp_transporter_table,2026-05-29
+verapamil,DB00661,inhibitor,,P-gp,ABCB1,P-gp,TRNSP INH,P-gp inhibitor,Verapamil,fda_cyp_transporter_table,2026-05-29
+voriconazole,DB00582,inhibitor,strong,3A,CYP3A,CYP,CYP Strg INH,3A strong inhibitor,Voriconazole,fda_cyp_transporter_table,2026-05-29
+voriconazole,DB00582,inhibitor,moderate,2C19,CYP2C19,CYP,CYP Mod INH,2C19 moderate inhibitor,Voriconazole,fda_cyp_transporter_table,2026-05-29
+voriconazole,DB00582,inhibitor,weak,2B6,CYP2B6,CYP,CYP WK INH,2B6; 2C9; weak inhibitor,Voriconazole,fda_cyp_transporter_table,2026-05-29
+voriconazole,DB00582,inhibitor,weak,2C9,CYP2C9,CYP,CYP WK INH,2B6; 2C9; weak inhibitor,Voriconazole,fda_cyp_transporter_table,2026-05-29
+voriconazole,DB00582,substrate,moderate_sensitive,2C19,CYP2C19,CYP,CYP Mod SENS SUB,2C19 moderate sensitive substrate,Voriconazole,fda_cyp_transporter_table,2026-05-29
+warfarin,DB00682,substrate,moderate_sensitive,2C9,CYP2C9,CYP,CYP Mod SENS SUB,2C9 moderate sensitive substrate,Warfarin,fda_cyp_transporter_table,2026-05-29
+zanubrutinib,DB15035,inducer,weak,3A,CYP3A,CYP,CYP WK IND,3A and 2C19 weak inducer,Zanubrutinib,fda_cyp_transporter_table,2026-05-29
+zanubrutinib,DB15035,inducer,weak,2C19,CYP2C19,CYP,CYP WK IND,3A and 2C19 weak inducer,Zanubrutinib,fda_cyp_transporter_table,2026-05-29
+zanubrutinib,DB15035,substrate,moderate_sensitive,3A,CYP3A,CYP,CYP Mod SENS SUB,3A moderately sensitive substrate,Zanubrutinib,fda_cyp_transporter_table,2026-05-29
+zileuton,DB00744,inhibitor,weak,1A2,CYP1A2,CYP,CYP WK INH,1A2 weak inhibitor,Zileuton,fda_cyp_transporter_table,2026-05-29
+zongertinib,,inhibitor,,BCRP,ABCG2,BCRP,TRNSP INH,BCRP inhibitor,,fda_cyp_transporter_table,2026-05-29

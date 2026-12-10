@@ -1,0 +1,140 @@
+# Centralized relative paths for the DDI mechanism verification pipeline.
+# All paths are resolved relative to the repository root via src/v2/paths.py.
+# Expert annotations live in standardized CSV/JSONL format under data/benchmark/.
+# Note: data/processed/drug_property_store.parquet is excluded for DrugBank licensing
+# and rebuilt deterministically via scripts/v2/rebuild_drugbank_stores.py.
+
+raw:
+  primekg_csv: data/raw/primekg/kg.csv
+  primekg_drug_features_csv: data/raw/primekg/drug_features.csv
+  ddinter_dir: data/raw/ddinter/
+  ddinter2_mechanisms_csv: data/raw/ddinter2/ddinter2_full.csv
+  hetionet_dir: data/raw/hetionet/
+  hgnc_tsv: data/raw/hgnc/hgnc_complete_set.txt
+  dailymed_ddi_csv: data/raw/dailymed_ddi_2026/final/DDI_2026_final_data_files/ddi_pubchem_resolved_qc.csv
+  dailymed_atc_lookup_csv: data/raw/dailymed_ddi_2026/final/DDI_2026_final_data_files/drug_atc_lookup.csv
+  fda_cyp_table_html: data/raw/fda_cyp/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems.html
+  flockhart_cyp_html: data/raw/p2_flockhart/MainTable_20250907125439.html
+  mesh_descriptors_ascii: data/raw/mesh/d2025.bin
+  primekgqa_dir: data/raw/primekgqa/
+  scifact_dir: data/raw/scifact/data/
+  drugbank_vocab_csv: data/raw/drugbank/drugbank_vocabulary.csv
+  dgidb_interactions_tsv: data/raw/dgidb/interactions.tsv
+processed:
+  primekg_igraph: data/processed/primekg_igraph.pkl
+  relation_cooccurrence: data/processed/relation_cooccurrence.pkl
+  relation_tfidf: data/processed/relation_tfidf.pkl
+  drug_synonym_dict: data/processed/drug_synonym_dict.json
+  gene_synonym_dict: data/processed/gene_synonym_dict.json
+  primekg_node_table: data/processed/primekg_node_table.csv
+  pubchem_synonym_cache: data/processed/pubchem_synonym_cache.json
+  rxnorm_synonym_cache: data/processed/rxnorm_synonym_cache.json
+  sapbert_synonym_index: data/processed/sapbert_synonym_index.pkl
+  faith_exact_node_embeddings: data/processed/faith_exact_node_embeddings.pkl
+  sapbert_full_catalog_index: data/processed/sapbert_full_catalog_index.pkl
+  ddinter_evidence_store: data/processed/ddinter_evidence_store.parquet
+  drug_property_store: data/processed/drug_property_store.parquet
+  label_evidence_store: data/processed/label_evidence_store.parquet
+  drug_pairs: data/processed/drug_pairs.csv
+  drug_pairs_v2: data/processed/drug_pairs_v2.csv
+  explanations_csv: data/processed/explanations.csv
+snapshots:
+  fda_enzyme_roles_csv: data/snapshots/fda_enzyme_roles_2026-05-29.csv
+  chembl_mechanisms_csv: data/snapshots/chembl_mechanisms_chembl_37.csv
+  phase_d_explanations_csv: data/snapshots/phase_d_explanations.csv
+  round2_explanations_csv: data/snapshots/round2_explanations.csv
+  round2_extractions_jsonl: data/snapshots/round2_extractions.jsonl
+  phase_d_extractions_jsonl: data/snapshots/phase_d_extractions.jsonl
+gold:
+  annotations_dir: data/benchmark/
+  phase_d_expert_xlsx: data/benchmark/auxiliary_evidence_pairs.csv
+  judge_exam_labels_csv: data/benchmark/adversarial_exam.csv
+benchmark:
+  canonical_claims_csv: data/benchmark/ddi_mech_claims.csv
+  canonical_claims_jsonl: data/benchmark/ddi_mech_claims.jsonl
+  canonical_pairs_csv: data/benchmark/drug_pairs.csv
+  canonical_metadata_json: data/benchmark/metadata.json
+  refutable_ceiling_labels_csv: data/benchmark/refutable_ceiling_audit.csv
+experiments:
+  configs_dir: experiments/configs/
+  logs_dir: experiments/logs/
+results:
+  figures_dir: results/figures/
+  tables_dir: results/tables/
+  paper_dir: paper_assets/
+  raw_figures_dir: paper_assets/raw_figures/
+  paper_dirs:
+  - paper_assets/
+  v2_results_dir: results/v2/
+v2_caches:
+  dir: results/v2/caches/
+  curated_pools_jsonl: results/v2/caches/curated_pools.jsonl
+  curated_evidence_packs_jsonl: results/v2/caches/curated_evidence_packs.jsonl
+  pubmed_pmc_raw_cache_jsonl: results/v2/caches/pubmed_pmc_raw_cache.jsonl
+  pubmed_evidence_packs_jsonl: results/v2/caches/pubmed_evidence_packs.jsonl
+  phase2_checker_cache_jsonl: results/v2/caches/phase2_checker_cache.jsonl
+  adversarial_exam_packs_jsonl: results/v2/caches/adversarial_exam_packs.jsonl
+  phase3_medgemma_cache_jsonl: results/v2/caches/phase3_medgemma_cache.jsonl
+  phase3_reasoning_sc_cache_jsonl: results/v2/caches/phase3_reasoning_sc_cache.jsonl
+  phase3_pipelines_cache_jsonl: results/v2/caches/phase3_pipelines_cache.jsonl
+  phase3_safe_search_cache_jsonl: results/v2/caches/phase3_safe_search_cache.jsonl
+  unified_role_kb_parquet: results/v2/caches/unified_role_kb.parquet
+  phase4_claim_frames_cache_jsonl: results/v2/caches/phase4_claim_frames_cache.jsonl
+  phase5_training_corpus_parquet: results/v2/caches/phase5_training_corpus.parquet
+  phase5_encoder_preds_jsonl: results/v2/caches/phase5_encoder_preds.jsonl
+  phase5_medgemma_qlora_preds_jsonl: results/v2/caches/phase5_medgemma_qlora_preds.jsonl
+v2_models:
+  dir: results/v2/models/
+  deberta_v3_large_prose_only_dir: results/v2/models/deberta_v3_large_prose_only/
+  deberta_v3_large_prose_plus_kb_dir: results/v2/models/deberta_v3_large_prose_plus_kb/
+  medgemma_4b_qlora_prose_only_dir: results/v2/models/medgemma_4b_qlora_prose_only/
+  medgemma_4b_qlora_prose_plus_kb_dir: results/v2/models/medgemma_4b_qlora_prose_plus_kb/
+v2_results:
+  curated_retrieval_ablation_csv: results/v2/curated_retrieval_ablation.csv
+  curated_retrieval_diagnostics_csv: results/v2/curated_retrieval_diagnostics.csv
+  curated_retrieval_predictions_csv: results/v2/curated_retrieval_predictions.csv
+  pubmed_vs_curated_csv: results/v2/pubmed_vs_curated.csv
+  pubmed_retrieval_diagnostics_csv: results/v2/pubmed_retrieval_diagnostics.csv
+  pubmed_vs_curated_predictions_csv: results/v2/pubmed_vs_curated_predictions.csv
+  phase2_5fold_cv_summary_csv: results/v2/phase2_5fold_cv_summary.csv
+  alignscore_eval_csv: results/v2/alignscore_eval.csv
+  alignscore_predictions_csv: results/v2/alignscore_predictions.csv
+  medgemma_eval_csv: results/v2/medgemma_eval.csv
+  medgemma_predictions_csv: results/v2/medgemma_predictions.csv
+  reasoning_sc_eval_csv: results/v2/reasoning_sc_eval.csv
+  reasoning_sc_predictions_csv: results/v2/reasoning_sc_predictions.csv
+  factuality_pipelines_eval_csv: results/v2/factuality_pipelines_eval.csv
+  factuality_pipelines_predictions_csv: results/v2/factuality_pipelines_predictions.csv
+  explanation_level_pipelines_csv: results/v2/explanation_level_pipelines.csv
+  adversarial_exam_comparators_csv: results/v2/adversarial_exam_comparators.csv
+  phase3_5fold_cv_summary_csv: results/v2/phase3_5fold_cv_summary.csv
+  comparator_matrix_csv: results/v2/comparator_matrix.csv
+  role_kb_summary_csv: results/v2/role_kb_summary.csv
+  compositional_eval_csv: results/v2/compositional_eval.csv
+  compositional_predictions_csv: results/v2/compositional_predictions.csv
+  role_consistency_eval_csv: results/v2/role_consistency_eval.csv
+  role_consistency_predictions_csv: results/v2/role_consistency_predictions.csv
+  refutable_ceiling_phase4_audit_csv: results/v2/refutable_ceiling_phase4_audit.csv
+  phase4_integrated_eval_csv: results/v2/phase4_integrated_eval.csv
+  phase4_5fold_cv_summary_csv: results/v2/phase4_5fold_cv_summary.csv
+  phase4_ceiling_attribution_csv: results/v2/phase4_ceiling_attribution.csv
+  phase4_adversarial_exam_csv: results/v2/phase4_adversarial_exam.csv
+  phase4_qualitative_examples_csv: results/v2/phase4_qualitative_examples.csv
+  phase5_corpus_summary_csv: results/v2/phase5_corpus_summary.csv
+  phase5_encoder_eval_csv: results/v2/phase5_encoder_eval.csv
+  phase5_conformal_curves_csv: results/v2/phase5_conformal_curves.csv
+  phase5_qlora_eval_csv: results/v2/phase5_qlora_eval.csv
+  phase5_ablation_matrix_csv: results/v2/phase5_ablation_matrix.csv
+  phase5_5fold_cv_summary_csv: results/v2/phase5_5fold_cv_summary.csv
+  phase5_adversarial_exam_csv: results/v2/phase5_adversarial_exam.csv
+  scifact_external_eval_csv: results/v2/scifact_external_eval.csv
+  refutable_ceiling_phase5_audit_csv: results/v2/refutable_ceiling_phase5_audit.csv
+  final_summary_table_csv: results/v2/final_summary_table.csv
+  cost_latency_table_csv: results/v2/cost_latency_table.csv
+  phase5_edge_cloud_frontier_csv: results/v2/phase5_edge_cloud_frontier.csv
+  phase5_clinical_triage_csv: results/v2/phase5_clinical_triage.csv
+  phase5_quote_grounding_csv: results/v2/phase5_quote_grounding.csv
+  phase6_qualitative_table_csv: results/v2/phase6_qualitative_table.csv
+  paper_macro_manifest_json: results/v2/paper_macro_manifest.json
+  manuscript_audit_csv: results/v2/manuscript_audit.csv
+  phase7_error_taxonomy_csv: results/v2/phase7_error_taxonomy.csv

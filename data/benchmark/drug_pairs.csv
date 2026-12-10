@@ -1,0 +1,181 @@
+split,pair_id,id_a,id_b,ddinter_sentences,has_interaction_text,mechanism_class,stratum,subgroup,source,drug_a,drug_b,edge,ddinter,fda_label,approved_a,familiar_a,obscure_a,chembl_max_phase_a,approved_b,familiar_b,obscure_b,chembl_max_phase_b
+dev,P001,DB00872,DB01068,4.0,True,metabolism,S1_documented,metabolism,ddinter,Conivaptan,Clonazepam,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P002,DB00041,DB12674,3.0,True,metabolism,S1_documented,metabolism,ddinter,Aldesleukin,Lurbinectedin,False,True,False,True,True,False,4.0,True,False,False,4.0
+dev,P003,DB00822,DB01320,8.0,True,metabolism,S1_documented,metabolism,ddinter,Disulfiram,Fosphenytoin,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P004,DB01023,DB01320,5.0,True,metabolism,S1_documented,metabolism,ddinter,Felodipine,Fosphenytoin,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P005,DB00321,DB00503,4.0,True,metabolism,S1_documented,metabolism,ddinter,Amitriptyline,Ritonavir,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P006,DB11979,DB12301,3.0,True,metabolism,S1_documented,metabolism,ddinter,Elagolix,Doravirine,False,True,False,True,False,False,4.0,True,True,False,4.0
+dev,P007,DB00557,DB08868,4.0,True,synergy,S1_documented,synergy,ddinter,Hydroxyzine,Fingolimod,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P008,DB00261,DB01159,5.0,True,synergy,S1_documented,synergy,ddinter,Anagrelide,Halothane,False,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P009,DB00295,DB01246,4.0,True,synergy,S1_documented,synergy,ddinter,Morphine,Alimemazine,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P010,DB00107,DB09104,5.0,True,synergy,S1_documented,synergy,ddinter,Oxytocin,Magnesium hydroxide,False,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P011,DB00060,DB00500,4.0,True,synergy,S1_documented,synergy,ddinter,Interferon beta-1a,Tolmetin,False,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P012,DB00208,DB06603,8.0,True,synergy,S1_documented,synergy,ddinter,Ticlopidine,Panobinostat,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P013,DB00197,DB11921,4.0,True,antagonism,S1_documented,antagonism,ddinter,Troglitazone,Deflazacort,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P014,DB00294,DB01124,4.0,True,antagonism,S1_documented,antagonism,ddinter,Etonogestrel,Tolbutamide,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P015,DB01115,DB11348,3.0,True,antagonism,S1_documented,antagonism,ddinter,Nifedipine,Calcium Phosphate,False,True,False,True,True,False,4.0,True,False,False,
+dev,P016,DB00277,DB04861,7.0,True,antagonism,S1_documented,antagonism,ddinter,Theophylline,Nebivolol,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P017,DB00456,DB09268,9.0,True,antagonism,S1_documented,antagonism,ddinter,Cefalotin,Picosulfuric acid,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P018,DB00871,DB06335,4.0,True,antagonism,S1_documented,antagonism,ddinter,Terbutaline,Saxagliptin,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P019,DB01016,DB11228,4.0,True,other_pk,S1_documented,other_pk,ddinter,Glyburide,Methylcellulose,False,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P020,DB08917,DB14491,3.0,True,other_pk,S1_documented,other_pk,ddinter,Ferric carboxymaltose,Ferrous fumarate,False,True,False,True,False,False,4.0,True,True,False,4.0
+dev,P021,DB05294,DB11760,3.0,True,other_pk,S1_documented,other_pk,ddinter,Vandetanib,Talazoparib,True,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P022,DB00731,DB11228,4.0,True,other_pk,S1_documented,other_pk,ddinter,Nateglinide,Methylcellulose,False,True,False,True,True,False,4.0,True,True,False,4.0
+dev,P023,DB00908,DB01390,5.0,True,other_pk,S1_documented,other_pk,ddinter,Quinidine,Sodium bicarbonate,True,True,False,True,True,False,4.0,True,False,False,
+dev,P024,DB00812,DB14509,8.0,True,other_pk,S1_documented,other_pk,ddinter,Phenylbutazone,Lithium carbonate,True,True,False,True,True,False,4.0,True,False,False,4.0
+dev,P025,DB00162,DB00196,,,,S1_documented,fda_label_only,dailymed,Vitamin A,Fluconazole,False,False,True,True,True,False,,True,True,False,4.0
+dev,P026,DB00915,DB06262,,,,S1_documented,fda_label_only,dailymed,Amantadine,Droxidopa,True,False,True,True,True,False,4.0,True,True,False,4.0
+dev,P027,DB00501,DB00519,,,,S1_documented,fda_label_only,dailymed,Cimetidine,Trandolapril,False,False,True,True,True,False,4.0,True,True,False,4.0
+dev,P028,DB01083,DB01182,,,,S1_documented,fda_label_only,dailymed,Orlistat,Propafenone,True,False,True,True,True,False,4.0,True,True,False,4.0
+dev,P029,DB00398,DB00683,,,,S1_documented,fda_label_only,dailymed,Sorafenib,Midazolam,True,False,True,True,True,False,4.0,True,True,False,4.0
+dev,P030,DB00277,DB00916,,,,S1_documented,fda_label_only,dailymed,Theophylline,Metronidazole,True,False,True,True,True,False,4.0,True,True,False,4.0
+dev,P031,DB00908,DB11598,,,,S2_graph_only,,primekg_edge,Quinidine,Antithrombin III human,True,False,False,True,True,False,4.0,True,True,False,
+dev,P032,DB00755,DB08899,,,,S2_graph_only,,primekg_edge,Tretinoin,Enzalutamide,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P033,DB00401,DB01558,,,,S2_graph_only,,primekg_edge,Nisoldipine,Bromazepam,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P034,DB00734,DB09256,,,,S2_graph_only,,primekg_edge,Risperidone,Tegafur,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P035,DB01205,DB01267,,,,S2_graph_only,,primekg_edge,Flumazenil,Paliperidone,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P036,DB01120,DB09265,,,,S2_graph_only,,primekg_edge,Gliclazide,Lixisenatide,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P037,DB00567,DB06271,,,,S2_graph_only,,primekg_edge,Cephalexin,Sulodexide,True,False,False,True,True,False,4.0,True,True,False,
+dev,P038,DB01030,DB04895,,,,S2_graph_only,,primekg_edge,Topotecan,Pegaptanib,True,False,False,True,True,False,4.0,True,True,False,
+dev,P039,DB08882,DB09216,,,,S2_graph_only,,primekg_edge,Linagliptin,Tolfenamic acid,True,False,False,True,True,False,4.0,True,True,False,
+dev,P040,DB00778,DB01599,,,,S2_graph_only,,primekg_edge,Roxithromycin,Probucol,True,False,False,True,True,False,,True,True,False,4.0
+dev,P041,DB00488,DB13200,,,,S2_graph_only,,primekg_edge,Altretamine,Lipegfilgrastim,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P042,DB00351,DB00982,,,,S2_graph_only,,primekg_edge,Megestrol acetate,Isotretinoin,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P043,DB00060,DB01115,,,,S2_graph_only,,primekg_edge,Interferon beta-1a,Nifedipine,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P044,DB00957,DB04871,,,,S2_graph_only,,primekg_edge,Norgestimate,Lorcaserin,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P045,DB00296,DB13873,,,,S2_graph_only,,primekg_edge,Ropivacaine,Fenofibric acid,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P046,DB00730,DB09081,,,,S2_graph_only,,primekg_edge,Thiabendazole,Idebenone,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P047,DB01140,DB11560,,,,S2_graph_only,,primekg_edge,Cefadroxil,Lesinurad,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P048,DB01348,DB01590,,,,S2_graph_only,,primekg_edge,Spirapril,Everolimus,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P049,DB00622,DB11823,,,,S2_graph_only,,primekg_edge,Nicardipine,Esketamine,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P050,DB00820,DB14006,,,,S2_graph_only,,primekg_edge,Tadalafil,Choline salicylate,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P051,DB00367,DB00530,,,,S2_graph_only,,primekg_edge,Levonorgestrel,Erlotinib,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P052,DB00806,DB09089,,,,S2_graph_only,,primekg_edge,Pentoxifylline,Trimebutine,True,False,False,True,True,False,4.0,True,True,False,
+dev,P053,DB00390,DB01330,,,,S2_graph_only,,primekg_edge,Digoxin,Cefotetan,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P054,DB00532,DB01096,,,,S2_graph_only,,primekg_edge,Mephenytoin,Oxamniquine,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P055,DB01139,DB09121,,,,S2_graph_only,,primekg_edge,Cefapirin,Aurothioglucose,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P056,DB00228,DB01017,,,,S2_graph_only,,primekg_edge,Enflurane,Minocycline,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P057,DB04896,DB06273,,,,S2_graph_only,,primekg_edge,Milnacipran,Tocilizumab,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P058,DB04840,DB06708,,,,S2_graph_only,,primekg_edge,Debrisoquine,Lumefantrine,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P059,DB01157,DB01413,,,,S2_graph_only,,primekg_edge,Trimetrexate,Cefepime,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P060,DB00031,DB08882,,,,S2_graph_only,,primekg_edge,Tenecteplase,Linagliptin,True,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P061,DB01083,DB06168,,,,S3_familiar,,none,Orlistat,Canakinumab,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P062,DB00877,DB06594,,,,S3_familiar,,none,Sirolimus,Agomelatine,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P063,DB06209,DB06770,,,,S3_familiar,,none,Prasugrel,Benzyl alcohol,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P064,DB00838,DB00980,,,,S3_familiar,,none,Clocortolone,Ramelteon,False,False,False,True,True,False,,True,True,False,4.0
+dev,P065,DB08801,DB08901,,,,S3_familiar,,none,Dimetindene,Ponatinib,False,False,False,True,True,False,3.0,True,True,False,4.0
+dev,P066,DB00539,DB01329,,,,S3_familiar,,none,Toremifene,Cefoperazone,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P067,DB04953,DB08816,,,,S3_familiar,,none,Ezogabine,Ticagrelor,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P068,DB00233,DB00994,,,,S3_familiar,,none,Aminosalicylic acid,Neomycin,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P069,DB00746,DB06711,,,,S3_familiar,,none,Deferoxamine,Naphazoline,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P070,DB09099,DB09209,,,,S3_familiar,,none,Somatostatin,Pholcodine,False,False,False,True,True,False,3.0,True,True,False,
+dev,P071,DB00207,DB00784,,,,S3_familiar,,none,Azithromycin,Mefenamic acid,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P072,DB06016,DB11943,,,,S3_familiar,,none,Cariprazine,Delafloxacin,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P073,DB08931,DB11121,,,,S3_familiar,,none,Riociguat,Chloroxylenol,False,False,False,True,True,False,4.0,True,True,False,2.0
+dev,P074,DB00229,DB09043,,,,S3_familiar,,none,Cefotiam,Albiglutide,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P075,DB00292,DB00664,,,,S3_familiar,,none,Etomidate,Sulfametopyrazine,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P076,DB01240,DB09102,,,,S3_familiar,,none,Epoprostenol,Daclatasvir,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P077,DB00724,DB09093,,,,S3_familiar,,none,Imiquimod,Chlortetracycline,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P078,DB00197,DB08879,,,,S3_familiar,,none,Troglitazone,Belimumab,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P079,DB00537,DB01174,,,,S3_familiar,,none,Ciprofloxacin,Phenobarbital,False,False,False,True,True,False,4.0,True,True,False,
+dev,P080,DB09267,DB12942,,,,S3_familiar,,none,Strontium ranelate,Lactitol,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P081,DB00044,DB00936,,,,S3_familiar,,none,Lutropin alfa,Salicylic acid,False,False,False,True,True,False,4.0,True,True,False,
+dev,P082,DB01394,DB01708,,,,S3_familiar,,none,Colchicine,Prasterone,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P083,DB00550,DB01333,,,,S3_familiar,,none,Propylthiouracil,Cefradine,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P084,DB00549,DB01007,,,,S3_familiar,,none,Zafirlukast,Tioconazole,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P085,DB00639,DB00890,,,,S3_familiar,,none,Butoconazole,Dienestrol,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P086,DB00615,DB00929,,,,S3_familiar,,none,Rifabutin,Misoprostol,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P087,DB00441,DB06602,,,,S3_familiar,,none,Gemcitabine,Reslizumab,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P088,DB00951,DB04209,,,,S3_familiar,,none,Isoniazid,Dequalinium,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P089,DB00912,DB06742,,,,S3_familiar,,none,Repaglinide,Ambroxol,False,False,False,True,True,False,4.0,True,True,False,
+dev,P090,DB00580,DB06643,,,,S3_familiar,,none,Valdecoxib,Denosumab,False,False,False,True,True,False,4.0,True,True,False,4.0
+dev,P091,DB00648,DB12057,,,,S4_obscure,,none,Mitotane,ORM-12741,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P092,DB06477,DB09209,,,,S4_obscure,,none,Sumanirole,Pholcodine,False,False,False,False,False,True,3.0,True,True,False,
+dev,P093,DB00334,DB12960,,,,S4_obscure,,none,Olanzapine,INCB-9471,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P094,DB01021,DB06075,,,,S4_obscure,,none,Trichlormethiazide,Linsitinib,False,False,False,True,True,False,4.0,False,False,True,3.0
+dev,P095,DB00645,DB11789,,,,S4_obscure,,none,Dyclonine,Hyodeoxycholic Acid,False,False,False,True,True,False,4.0,False,False,True,1.0
+dev,P096,DB00892,DB12388,,,,S4_obscure,,none,Oxybuprocaine,Evocalcet,False,False,False,True,True,False,4.0,False,False,True,3.0
+dev,P097,DB01576,DB12677,,,,S4_obscure,,none,Dextroamphetamine,Soblidotin,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P098,DB00787,DB11830,,,,S4_obscure,,none,Acyclovir,Mocetinostat,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P099,DB00537,DB00786,,,,S4_obscure,,none,Ciprofloxacin,Marimastat,False,False,False,True,True,False,4.0,False,False,True,3.0
+dev,P100,DB06440,DB11386,,,,S4_obscure,,none,Ravuconazole,Chlorobutanol,False,False,False,False,False,True,2.0,True,True,False,2.0
+dev,P101,DB01381,DB11686,,,,S4_obscure,,none,Ginkgo biloba,Iferanserin,False,False,False,True,True,False,,False,False,True,3.0
+dev,P102,DB11639,DB12681,,,,S4_obscure,,none,Dibotermin alfa,Salirasib,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P103,DB00721,DB14908,,,,S4_obscure,,none,Procaine,Refanezumab,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P104,DB01400,DB05552,,,,S4_obscure,,none,Neostigmine,TG100-115,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P105,DB01597,DB06116,,,,S4_obscure,,none,Cilastatin,Eldelumab,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P106,DB00876,DB06241,,,,S4_obscure,,none,Eprosartan,Clenoliximab,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P107,DB04900,DB12245,,,,S4_obscure,,none,Thymalfasin,Triclabendazole,False,False,False,False,False,True,3.0,True,True,False,4.0
+dev,P108,DB05038,DB08814,,,,S4_obscure,,none,Anatibant,Triflusal,False,False,False,False,False,True,2.0,True,True,False,
+dev,P109,DB14006,DB14809,,,,S4_obscure,,none,Choline salicylate,Anetumab ravtansine,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P110,DB00621,DB12339,,,,S4_obscure,,none,Oxandrolone,Radezolid,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P111,DB09214,DB12340,,,,S4_obscure,,none,Dexketoprofen,Navitoclax,False,False,False,True,True,False,4.0,False,False,True,3.0
+dev,P112,DB04919,DB08931,,,,S4_obscure,,none,Alfimeprase,Riociguat,False,False,False,False,False,True,3.0,True,True,False,4.0
+dev,P113,DB12341,DB14520,,,,S4_obscure,,none,LY-2456302,Tetraferric tricitrate decahydrate,False,False,False,False,False,True,3.0,True,True,False,
+dev,P114,DB01208,DB12202,,,,S4_obscure,,none,Sparfloxacin,Zalutumumab,False,False,False,True,True,False,4.0,False,False,True,3.0
+dev,P115,DB06317,DB13934,,,,S4_obscure,,none,Elotuzumab,Ligandrol,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P116,DB00356,DB11674,,,,S4_obscure,,none,Chlorzoxazone,Equol,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P117,DB04853,DB06219,,,,S4_obscure,,none,Binodenoson,Dalbavancin,False,False,False,False,False,True,3.0,True,True,False,4.0
+dev,P118,DB01580,DB05399,,,,S4_obscure,,none,Oxprenolol,Succinobucol,False,False,False,True,True,False,4.0,False,False,True,3.0
+dev,P119,DB01228,DB15277,,,,S4_obscure,,none,Encainide,Gedivumab,False,False,False,True,True,False,4.0,False,False,True,2.0
+dev,P120,DB00987,DB14891,,,,S4_obscure,,none,Cytarabine,Vobarilizumab,False,False,False,True,True,False,4.0,False,False,True,2.0
+test,R001,DB08873,DB01551,8.0,True,metabolism,S1_documented,metabolism,ddinter,Boceprevir,Dihydrocodeine,False,True,False,True,True,False,4.0,True,True,False,4.0
+test,R002,DB01234,DB05521,8.0,True,metabolism,S1_documented,metabolism,ddinter,Dexamethasone,Telaprevir,True,True,False,True,True,False,4.0,True,True,False,4.0
+test,R003,DB01126,DB12267,4.0,True,metabolism,S1_documented,metabolism,ddinter,Dutasteride,Brigatinib,False,True,False,True,True,False,4.0,True,True,False,4.0
+test,R004,DB00275,DB00902,6.0,True,synergy,S1_documented,synergy,ddinter,Olmesartan,Methdilazine,False,True,False,True,True,False,3.0,True,True,False,4.0
+test,R005,DB00248,DB00350,5.0,True,synergy,S1_documented,synergy,ddinter,Cabergoline,Minoxidil,True,True,False,True,True,False,4.0,True,True,False,4.0
+test,R006,DB00445,DB00900,3.0,True,synergy,S1_documented,synergy,ddinter,Epirubicin,Didanosine,False,True,False,True,True,False,4.0,True,True,False,4.0
+test,R007,DB00612,DB00749,6.0,True,antagonism,S1_documented,antagonism,ddinter,Bisoprolol,Etodolac,True,True,False,True,True,False,4.0,True,True,False,4.0
+test,R008,DB01244,DB11093,3.0,True,antagonism,S1_documented,antagonism,ddinter,Bepridil,Calcium citrate,False,True,False,True,True,False,4.0,True,False,False,
+test,R009,DB00903,DB00963,7.0,True,antagonism,S1_documented,antagonism,ddinter,Etacrynic acid,Bromfenac,False,True,False,True,True,False,4.0,True,True,False,4.0
+test,R010,DB06772,DB12141,4.0,True,other_pk,S1_documented,other_pk,ddinter,Cabazitaxel,Gilteritinib,True,True,False,True,True,False,4.0,True,False,False,4.0
+test,R011,DB00169,DB00930,4.0,True,other_pk,S1_documented,other_pk,ddinter,Cholecalciferol,Colesevelam,True,True,False,True,True,False,4.0,True,True,False,4.0
+test,R012,DB00316,DB01233,4.0,True,other_pk,S1_documented,other_pk,ddinter,Acetaminophen,Metoclopramide,True,True,False,True,True,False,4.0,True,True,False,4.0
+test,R013,DB00373,DB00484,,,,S1_documented,fda_label_only,dailymed,Timolol,Brimonidine,True,False,True,True,True,False,4.0,True,True,False,4.0
+test,R014,DB00415,DB04573,,,,S1_documented,fda_label_only,dailymed,Ampicillin,Estriol,False,False,True,True,True,False,4.0,True,True,False,4.0
+test,R015,DB00316,DB00478,,,,S1_documented,fda_label_only,dailymed,Acetaminophen,Rimantadine,False,False,True,True,True,False,4.0,True,True,False,4.0
+test,R016,DB00354,DB11730,,,,S2_graph_only,,primekg_edge,Buclizine,Ribociclib,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R017,DB00338,DB00762,,,,S2_graph_only,,primekg_edge,Omeprazole,Irinotecan,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R018,DB01452,DB06292,,,,S2_graph_only,,primekg_edge,Diamorphine,Dapagliflozin,True,False,False,True,True,False,3.0,True,True,False,4.0
+test,R019,DB01254,DB08911,,,,S2_graph_only,,primekg_edge,Dasatinib,Trametinib,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R020,DB00280,DB09238,,,,S2_graph_only,,primekg_edge,Disopyramide,Manidipine,True,False,False,True,True,False,4.0,True,True,False,3.0
+test,R021,DB00651,DB09095,,,,S2_graph_only,,primekg_edge,Dyphylline,Difluocortolone,True,False,False,True,True,False,4.0,True,True,False,2.0
+test,R022,DB01418,DB08880,,,,S2_graph_only,,primekg_edge,Acenocoumarol,Teriflunomide,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R023,DB00482,DB08893,,,,S2_graph_only,,primekg_edge,Celecoxib,Mirabegron,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R024,DB01132,DB01244,,,,S2_graph_only,,primekg_edge,Pioglitazone,Bepridil,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R025,DB00347,DB00949,,,,S2_graph_only,,primekg_edge,Trimethadione,Felbamate,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R026,DB00604,DB06153,,,,S2_graph_only,,primekg_edge,Cisapride,Pizotifen,True,False,False,True,True,False,4.0,True,True,False,
+test,R027,DB00180,DB06287,,,,S2_graph_only,,primekg_edge,Flunisolide,Temsirolimus,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R028,DB00328,DB01073,,,,S2_graph_only,,primekg_edge,Indomethacin,Fludarabine,True,False,False,True,True,False,4.0,True,True,False,
+test,R029,DB00327,DB00675,,,,S2_graph_only,,primekg_edge,Hydromorphone,Tamoxifen,True,False,False,True,True,False,4.0,True,True,False,4.0
+test,R030,DB00246,DB01407,,,,S2_graph_only,,primekg_edge,Ziprasidone,Clenbuterol,True,False,False,True,True,False,4.0,True,True,False,2.0
+test,R031,DB00382,DB00988,,,,S3_familiar,,none,Tacrine,Dopamine,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R032,DB00452,DB01131,,,,S3_familiar,,none,Framycetin,Proguanil,False,False,False,True,True,False,,True,True,False,4.0
+test,R033,DB00222,DB08909,,,,S3_familiar,,none,Glimepiride,Glycerol phenylbutyrate,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R034,DB00222,DB00563,,,,S3_familiar,,none,Glimepiride,Methotrexate,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R035,DB00943,DB01135,,,,S3_familiar,,none,Zalcitabine,Doxacurium,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R036,DB01626,DB09296,,,,S3_familiar,,none,Pargyline,Ombitasvir,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R037,DB00058,DB00086,,,,S3_familiar,,none,Alpha-1-proteinase inhibitor,Streptokinase,False,False,False,True,True,False,,True,True,False,4.0
+test,R038,DB00253,DB04920,,,,S3_familiar,,none,Medrysone,Clevidipine,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R039,DB01260,DB11604,,,,S3_familiar,,none,Desonide,Tetanus Immune Globulin,False,False,False,True,True,False,4.0,True,True,False,
+test,R040,DB04868,DB14543,,,,S3_familiar,,none,Nilotinib,Hydrocortisone probutate,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R041,DB00969,DB06719,,,,S3_familiar,,none,Alosetron,Buserelin,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R042,DB00375,DB00590,,,,S3_familiar,,none,Colestipol,Doxazosin,False,False,False,True,True,False,,True,True,False,4.0
+test,R043,DB00728,DB06211,,,,S3_familiar,,none,Rocuronium,Doripenem,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R044,DB01093,DB11057,,,,S3_familiar,,none,Dimethyl sulfoxide,Mineral oil,False,False,False,True,True,False,4.0,True,True,False,
+test,R045,DB00437,DB11569,,,,S3_familiar,,none,Allopurinol,Ixekizumab,False,False,False,True,True,False,4.0,True,True,False,4.0
+test,R046,DB06321,DB09128,,,,S4_obscure,,none,R-348,Brexpiprazole,False,False,False,False,False,True,2.0,True,True,False,4.0
+test,R047,DB00634,DB05220,,,,S4_obscure,,none,Sulfacetamide,Alisertib,False,False,False,True,True,False,4.0,False,False,True,3.0
+test,R048,DB01196,DB06515,,,,S4_obscure,,none,Estramustine,Resiniferatoxin,False,False,False,True,True,False,,False,False,True,3.0
+test,R049,DB11832,DB12023,,,,S4_obscure,,none,Crenolanib,Benralizumab,False,False,False,False,False,True,3.0,True,True,False,4.0
+test,R050,DB00353,DB06302,,,,S4_obscure,,none,Methylergometrine,Glesatinib,False,False,False,True,True,False,4.0,False,False,True,2.0
+test,R051,DB01608,DB07943,,,,S4_obscure,,none,Periciazine,SD-0006,False,False,False,True,True,False,,False,False,True,1.0
+test,R052,DB00134,DB01954,,,,S4_obscure,,none,Methionine,Rolipram,False,False,False,True,True,False,,False,False,True,2.0
+test,R053,DB00290,DB06061,,,,S4_obscure,,none,Bleomycin,AZD-8330,False,False,False,True,True,False,4.0,False,False,True,1.0
+test,R054,DB06285,DB15250,,,,S4_obscure,,none,Teriparatide,Vercirnon,False,False,False,True,True,False,4.0,False,False,True,3.0
+test,R055,DB01126,DB15120,,,,S4_obscure,,none,Dutasteride,GSK-239512,False,False,False,True,True,False,4.0,False,False,True,2.0
+test,R056,DB00523,DB12807,,,,S4_obscure,,none,Alitretinoin,Naptumomab Estafenatox,False,False,False,True,True,False,4.0,False,False,True,2.0
+test,R057,DB00600,DB15245,,,,S4_obscure,,none,Monobenzone,Olorofim,False,False,False,True,True,False,4.0,False,False,True,3.0
+test,R058,DB01407,DB12344,,,,S4_obscure,,none,Clenbuterol,Fezakinumab,False,False,False,True,True,False,2.0,False,False,True,2.0
+test,R059,DB00572,DB12836,,,,S4_obscure,,none,Atropine,Grapiprant,False,False,False,True,True,False,4.0,False,False,True,2.0
+test,R060,DB05169,DB08905,,,,S4_obscure,,none,AT9283,Formestane,False,False,False,False,False,True,2.0,True,True,False,

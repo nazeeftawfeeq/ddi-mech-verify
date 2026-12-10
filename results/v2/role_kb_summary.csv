@@ -1,0 +1,9 @@
+source_tier,domain,n_facts,n_unique_drugs,n_unique_targets,n_clinical_grade,n_in_vitro_or_tbd,n_with_potency,dev_drug_overlap,dev_drug_coverage_rate,unmapped_entries_logged
+tier1_fda,pk,379,222,17,379,0,261,30,0.1587,40
+tier2_flockhart,pk,552,345,8,347,52,347,47,0.2487,26
+tier3_chembl,pd,6094,4390,1321,0,0,0,175,0.9259,0
+tier4a_drugbank_cat,pk,12527,1618,33,0,0,734,115,0.6085,0
+tier4b_profile_text,pk,9,8,4,0,0,2,1,0.0053,0
+tier4c_ddinter_label,pk,2384,332,20,0,188,1115,37,0.1958,5191
+ALL_PK,pk,15851,1673,34,726,240,2459,115,0.6085,5257
+ALL_TIERS,all,21945,4756,1355,726,240,2459,182,0.963,5257

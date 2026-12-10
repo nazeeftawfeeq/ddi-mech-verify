@@ -1,0 +1,121 @@
+system_id,evidence_regime,ceiling_set,category,n_items,n_flagged,recall,recall_ci_low,recall_ci_high
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_dev,REFUTED,9,1,0.111111,0.01989,0.435006
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_dev,ROLE_CONFLICT,9,5,0.555556,0.266647,0.811225
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_dev,NOT_REFUTABLE,14,1,0.071429,0.012722,0.314693
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_dev,ALL_REFUTABLE,18,6,0.333333,0.162786,0.562509
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_dev,ALL_FALSE,32,7,0.21875,0.110237,0.387553
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,B_test_random,REFUTED,3,0,0.0,0.0,0.561506
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,B_test_random,ROLE_CONFLICT,3,0,0.0,0.0,0.561506
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,B_test_random,ALL_REFUTABLE,6,0,0.0,0.0,0.390343
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,B_test_random,ALL_FALSE,13,0,0.0,0.0,0.228102
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_plus_B,REFUTED,12,1,0.083333,0.014865,0.353886
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_plus_B,ROLE_CONFLICT,12,5,0.416667,0.193257,0.680493
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_plus_B,NOT_REFUTABLE,21,1,0.047619,0.008456,0.226698
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_plus_B,ALL_REFUTABLE,24,6,0.25,0.119992,0.448998
+task6_role_consistency (curated_structured_all__hybrid__R1_R2_R3a_R4__R2_strict),curated_kb,A_plus_B,ALL_FALSE,45,7,0.155556,0.077453,0.287842
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_dev,REFUTED,9,0,0.0,0.0,0.299153
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_dev,ROLE_CONFLICT,9,1,0.111111,0.01989,0.435006
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_dev,NOT_REFUTABLE,14,2,0.142857,0.040093,0.399419
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_dev,ALL_REFUTABLE,18,1,0.055556,0.009875,0.257578
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_dev,ALL_FALSE,32,3,0.09375,0.032401,0.242185
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,B_test_random,REFUTED,3,0,0.0,0.0,0.561506
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,B_test_random,ROLE_CONFLICT,3,1,0.333333,0.06149,0.792345
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,B_test_random,ALL_REFUTABLE,6,1,0.166667,0.030053,0.563509
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,B_test_random,ALL_FALSE,13,1,0.076923,0.01371,0.333145
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_plus_B,REFUTED,12,0,0.0,0.0,0.242501
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_plus_B,ROLE_CONFLICT,12,2,0.166667,0.046964,0.448036
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_plus_B,NOT_REFUTABLE,21,2,0.095238,0.026518,0.289146
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_plus_B,ALL_REFUTABLE,24,2,0.083333,0.023158,0.258492
+task5_compositional (curated_structured_all__pk_plus_pd_axis_c4__hybrid__weakest_modality_ranked_perp__conflict_as_contradicted__alters_potdom),curated_kb,A_plus_B,ALL_FALSE,45,4,0.088889,0.035111,0.207339
+gpt61_sol_holistic_text_only,curated_only,A_dev,REFUTED,9,4,0.444444,0.188775,0.733353
+gpt61_sol_holistic_text_only,curated_only,A_dev,ROLE_CONFLICT,9,0,0.0,0.0,0.299153
+gpt61_sol_holistic_text_only,curated_only,A_dev,NOT_REFUTABLE,14,0,0.0,0.0,0.215317
+gpt61_sol_holistic_text_only,curated_only,A_dev,ALL_REFUTABLE,18,4,0.222222,0.090008,0.45215
+gpt61_sol_holistic_text_only,curated_only,A_dev,ALL_FALSE,32,4,0.125,0.049701,0.280686
+gpt61_sol_holistic_text_only,curated_only,B_test_random,REFUTED,3,1,0.333333,0.06149,0.792345
+gpt61_sol_holistic_text_only,curated_only,B_test_random,ROLE_CONFLICT,3,1,0.333333,0.06149,0.792345
+gpt61_sol_holistic_text_only,curated_only,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+gpt61_sol_holistic_text_only,curated_only,B_test_random,ALL_REFUTABLE,6,2,0.333333,0.096769,0.700012
+gpt61_sol_holistic_text_only,curated_only,B_test_random,ALL_FALSE,13,2,0.153846,0.043257,0.422352
+gpt61_sol_holistic_text_only,curated_only,A_plus_B,REFUTED,12,5,0.416667,0.193257,0.680493
+gpt61_sol_holistic_text_only,curated_only,A_plus_B,ROLE_CONFLICT,12,1,0.083333,0.014865,0.353886
+gpt61_sol_holistic_text_only,curated_only,A_plus_B,NOT_REFUTABLE,21,0,0.0,0.0,0.154644
+gpt61_sol_holistic_text_only,curated_only,A_plus_B,ALL_REFUTABLE,24,6,0.25,0.119992,0.448998
+gpt61_sol_holistic_text_only,curated_only,A_plus_B,ALL_FALSE,45,6,0.133333,0.062571,0.261776
+phase4_neuro_symbolic_p1,curated_only,A_dev,REFUTED,9,5,0.555556,0.266647,0.811225
+phase4_neuro_symbolic_p1,curated_only,A_dev,ROLE_CONFLICT,9,6,0.666667,0.354197,0.879418
+phase4_neuro_symbolic_p1,curated_only,A_dev,NOT_REFUTABLE,14,3,0.214286,0.075712,0.475897
+phase4_neuro_symbolic_p1,curated_only,A_dev,ALL_REFUTABLE,18,11,0.611111,0.386187,0.79695
+phase4_neuro_symbolic_p1,curated_only,A_dev,ALL_FALSE,32,14,0.4375,0.281651,0.606747
+phase4_neuro_symbolic_p1,curated_only,B_test_random,REFUTED,3,1,0.333333,0.06149,0.792345
+phase4_neuro_symbolic_p1,curated_only,B_test_random,ROLE_CONFLICT,3,2,0.666667,0.207655,0.93851
+phase4_neuro_symbolic_p1,curated_only,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+phase4_neuro_symbolic_p1,curated_only,B_test_random,ALL_REFUTABLE,6,3,0.5,0.187613,0.812387
+phase4_neuro_symbolic_p1,curated_only,B_test_random,ALL_FALSE,13,3,0.230769,0.081794,0.502569
+phase4_neuro_symbolic_p1,curated_only,A_plus_B,REFUTED,12,6,0.5,0.253778,0.746222
+phase4_neuro_symbolic_p1,curated_only,A_plus_B,ROLE_CONFLICT,12,8,0.666667,0.390618,0.861882
+phase4_neuro_symbolic_p1,curated_only,A_plus_B,NOT_REFUTABLE,21,3,0.142857,0.049809,0.346365
+phase4_neuro_symbolic_p1,curated_only,A_plus_B,ALL_REFUTABLE,24,14,0.583333,0.388343,0.755327
+phase4_neuro_symbolic_p1,curated_only,A_plus_B,ALL_FALSE,45,17,0.377778,0.251079,0.523703
+phase4_neuro_symbolic_p2,curated_only,A_dev,REFUTED,9,5,0.555556,0.266647,0.811225
+phase4_neuro_symbolic_p2,curated_only,A_dev,ROLE_CONFLICT,9,6,0.666667,0.354197,0.879418
+phase4_neuro_symbolic_p2,curated_only,A_dev,NOT_REFUTABLE,14,3,0.214286,0.075712,0.475897
+phase4_neuro_symbolic_p2,curated_only,A_dev,ALL_REFUTABLE,18,11,0.611111,0.386187,0.79695
+phase4_neuro_symbolic_p2,curated_only,A_dev,ALL_FALSE,32,14,0.4375,0.281651,0.606747
+phase4_neuro_symbolic_p2,curated_only,B_test_random,REFUTED,3,1,0.333333,0.06149,0.792345
+phase4_neuro_symbolic_p2,curated_only,B_test_random,ROLE_CONFLICT,3,2,0.666667,0.207655,0.93851
+phase4_neuro_symbolic_p2,curated_only,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+phase4_neuro_symbolic_p2,curated_only,B_test_random,ALL_REFUTABLE,6,3,0.5,0.187613,0.812387
+phase4_neuro_symbolic_p2,curated_only,B_test_random,ALL_FALSE,13,3,0.230769,0.081794,0.502569
+phase4_neuro_symbolic_p2,curated_only,A_plus_B,REFUTED,12,6,0.5,0.253778,0.746222
+phase4_neuro_symbolic_p2,curated_only,A_plus_B,ROLE_CONFLICT,12,8,0.666667,0.390618,0.861882
+phase4_neuro_symbolic_p2,curated_only,A_plus_B,NOT_REFUTABLE,21,3,0.142857,0.049809,0.346365
+phase4_neuro_symbolic_p2,curated_only,A_plus_B,ALL_REFUTABLE,24,14,0.583333,0.388343,0.755327
+phase4_neuro_symbolic_p2,curated_only,A_plus_B,ALL_FALSE,45,17,0.377778,0.251079,0.523703
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_dev,REFUTED,9,4,0.444444,0.188775,0.733353
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_dev,ROLE_CONFLICT,9,0,0.0,0.0,0.299153
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_dev,NOT_REFUTABLE,14,2,0.142857,0.040093,0.399419
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_dev,ALL_REFUTABLE,18,4,0.222222,0.090008,0.45215
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_dev,ALL_FALSE,32,6,0.1875,0.088894,0.353095
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,B_test_random,REFUTED,3,1,0.333333,0.06149,0.792345
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,B_test_random,ROLE_CONFLICT,3,1,0.333333,0.06149,0.792345
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,B_test_random,ALL_REFUTABLE,6,2,0.333333,0.096769,0.700012
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,B_test_random,ALL_FALSE,13,2,0.153846,0.043257,0.422352
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_plus_B,REFUTED,12,5,0.416667,0.193257,0.680493
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_plus_B,ROLE_CONFLICT,12,1,0.083333,0.014865,0.353886
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_plus_B,NOT_REFUTABLE,21,2,0.095238,0.026518,0.289146
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_plus_B,ALL_REFUTABLE,24,6,0.25,0.119992,0.448998
+gpt61_sol_holistic_text_only,curated_plus_pubmed_joint,A_plus_B,ALL_FALSE,45,8,0.177778,0.092943,0.313301
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_dev,REFUTED,9,4,0.444444,0.188775,0.733353
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_dev,ROLE_CONFLICT,9,6,0.666667,0.354197,0.879418
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_dev,NOT_REFUTABLE,14,4,0.285714,0.117212,0.546495
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_dev,ALL_REFUTABLE,18,10,0.555556,0.337161,0.754408
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_dev,ALL_FALSE,32,14,0.4375,0.281651,0.606747
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,B_test_random,REFUTED,3,1,0.333333,0.06149,0.792345
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,B_test_random,ROLE_CONFLICT,3,2,0.666667,0.207655,0.93851
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,B_test_random,ALL_REFUTABLE,6,3,0.5,0.187613,0.812387
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,B_test_random,ALL_FALSE,13,3,0.230769,0.081794,0.502569
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_plus_B,REFUTED,12,5,0.416667,0.193257,0.680493
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_plus_B,ROLE_CONFLICT,12,8,0.666667,0.390618,0.861882
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_plus_B,NOT_REFUTABLE,21,4,0.190476,0.076674,0.40001
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_plus_B,ALL_REFUTABLE,24,13,0.541667,0.350746,0.721089
+phase4_neuro_symbolic_p1,curated_plus_pubmed_joint,A_plus_B,ALL_FALSE,45,17,0.377778,0.251079,0.523703
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_dev,REFUTED,9,4,0.444444,0.188775,0.733353
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_dev,ROLE_CONFLICT,9,6,0.666667,0.354197,0.879418
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_dev,NOT_REFUTABLE,14,4,0.285714,0.117212,0.546495
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_dev,ALL_REFUTABLE,18,10,0.555556,0.337161,0.754408
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_dev,ALL_FALSE,32,14,0.4375,0.281651,0.606747
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,B_test_random,REFUTED,3,1,0.333333,0.06149,0.792345
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,B_test_random,ROLE_CONFLICT,3,2,0.666667,0.207655,0.93851
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,B_test_random,NOT_REFUTABLE,7,0,0.0,0.0,0.354339
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,B_test_random,ALL_REFUTABLE,6,3,0.5,0.187613,0.812387
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,B_test_random,ALL_FALSE,13,3,0.230769,0.081794,0.502569
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_plus_B,REFUTED,12,5,0.416667,0.193257,0.680493
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_plus_B,ROLE_CONFLICT,12,8,0.666667,0.390618,0.861882
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_plus_B,NOT_REFUTABLE,21,4,0.190476,0.076674,0.40001
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_plus_B,ALL_REFUTABLE,24,13,0.541667,0.350746,0.721089
+phase4_neuro_symbolic_p2,curated_plus_pubmed_joint,A_plus_B,ALL_FALSE,45,17,0.377778,0.251079,0.523703

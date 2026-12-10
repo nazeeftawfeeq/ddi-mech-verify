@@ -1,0 +1,88 @@
+{
+  "inputs": {
+    "chembl_mechanisms_csv": {
+      "license": "CC BY-SA 3.0 (ChEMBL/EMBL-EBI)",
+      "relative_path": "data/snapshots/chembl_mechanisms_chembl_37.csv",
+      "sha256": "aaadd20312e992aafb13d10ffec0d71f6a336a2eb1446365b454faa4b99574ee"
+    },
+    "primekg_drug_features_csv": {
+      "datafile_url": "https://dataverse.harvard.edu/api/access/datafile/6180619?format=original",
+      "relative_path": "data/raw/primekg/drug_features.csv",
+      "sha256": "21ca9cc6d4aa31992e6223cbf9c12a1b1409ea7f4882e5b2fd58e67b4305de73",
+      "source_doi": "10.7910/DVN/IXA7BM"
+    }
+  },
+  "license_notice": "DrugBank narrative profile prose is excluded from the public repository. Licensed users reconstruct drug_property_store.parquet and Tier 4a/4b KB provenance deterministically using scripts/v2/rebuild_drugbank_stores.py --rebuild.",
+  "schema_version": "1.0.0",
+  "targets": {
+    "drug_property_store_parquet": {
+      "columns": [
+        "record_id",
+        "source",
+        "source_version",
+        "drug_id",
+        "drug_name",
+        "field",
+        "sentence",
+        "char_start",
+        "char_end",
+        "sent_index",
+        "field_text"
+      ],
+      "field_counts": {
+        "atc_4": 2818,
+        "category": 5695,
+        "chembl_mechanism": 827,
+        "description": 12408,
+        "half_life": 2508,
+        "indication": 4556,
+        "mechanism_of_action": 11435,
+        "pharmacodynamics": 9478,
+        "protein_binding": 1683
+      },
+      "n_drugs": 5729,
+      "n_rows": 51408,
+      "relative_path": "data/processed/drug_property_store.parquet",
+      "sha256": "1e24b1749d14e6b5031508f358052ca3d5c936891171728a8078d8cd7be6f31e"
+    },
+    "unified_role_kb_parquet": {
+      "columns": [
+        "fact_id",
+        "drugbank_id",
+        "drug_name",
+        "domain",
+        "role",
+        "polarity_group",
+        "target_canonical",
+        "target_symbol",
+        "target_name",
+        "target_family",
+        "target_specificity",
+        "potency",
+        "evidence_grade",
+        "modality",
+        "source_tier",
+        "provenance_id",
+        "provenance_text",
+        "char_start",
+        "char_end",
+        "source_pair_id_1",
+        "source_pair_id_2",
+        "n_distinct_partners"
+      ],
+      "n_drugs": 4756,
+      "n_rows": 21945,
+      "n_targets": 1356,
+      "relative_path": "results/v2/caches/unified_role_kb.parquet",
+      "sha256": "56b3cf34996d2c49692b14aca791199df7d41ac29718491f473f1ed647047984",
+      "source_tier_counts": {
+        "tier1_fda": 379,
+        "tier2_flockhart": 552,
+        "tier3_chembl": 6094,
+        "tier4a_drugbank_cat": 12527,
+        "tier4b_profile_text": 9,
+        "tier4c_ddinter_label": 2384
+      }
+    }
+  }
+}

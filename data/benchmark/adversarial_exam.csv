@@ -1,0 +1,224 @@
+item_id,section,label,note,labelled_before_runs
+EVAL-01:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-01:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-02:0~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-02:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-02:3~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-02:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-02:4~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-02:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-03:0~action_flip,perturbed,unsupported,evidence: 'inhibitory effect against the serotonin ... receptors' (opposite),True
+EVAL-03:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-03:1~action_flip,perturbed,unsupported,evidence: 'inhibitory effect against the ... noradrenaline receptors' (opposite),True
+EVAL-03:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-03:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-03:3~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-03:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:3~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:4~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:5~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:5~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-04:7~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-05:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-05:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-05:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-05:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-05:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-06:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-06:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-06:3~action_flip,perturbed,unsupported,hard: evidence describes OTHER drugs inhibiting CYP1A2 (third-drug trap),True
+EVAL-06:3~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-06:5~action_flip,perturbed,unsupported,hard: evidence describes mirabegron inhibiting tamsulosin metabolism,True
+EVAL-06:5~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-07:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-07:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-07:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-07:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-07:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-09:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-09:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-09:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-09:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-09:5~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-09:5~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-10:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-10:3~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-10:3~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-11:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-11:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-11:3~object_swap,perturbed,exclude,ill-formed ('leads to cAMP levels'),True
+EVAL-11:4~object_swap,perturbed,exclude,ill-formed ('leads to cAMP levels'),True
+EVAL-12:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-12:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-12:1~object_swap,perturbed,exclude,TRUE: the beta-2 receptor is a Gs protein-coupled receptor,True
+EVAL-13:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-13:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-13:2~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-13:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-13:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-13:5~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-13:5~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-14:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-14:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-14:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-15:2~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-15:2~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-15:8~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-16:9~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-16:9~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-17:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:2~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:5~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-18:5~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:2~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:3~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:5~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:7~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-19:7~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-21:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-21:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-21:7~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-21:7~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-22:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-22:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-22:3~object_swap,perturbed,exclude,TRUE: pentosan polysulfate is a heparin-like anticoagulant,True
+EVAL-22:13~partner_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-22:14~partner_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-23:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-23:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:2~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:3~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:4~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:5~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:5~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-24:22~direction_flip,perturbed,exclude,risky: a 'non-sedating' profile could fairly be read as decreasing sedation,True
+EVAL-24:23~direction_flip,perturbed,exclude,risky: as EVAL-24:22,True
+EVAL-25:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-25:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-26:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-26:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-26:2~direction_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-26:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-27:2~object_swap,perturbed,exclude,ill-formed ('facilitates amino acid levels'),True
+EVAL-27:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-27:7~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-27:7~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-27:11~object_swap,perturbed,exclude,arguably true: folate has a role in amino-acid (homocysteine->methionine) metabolism,True
+EVAL-28:3~object_swap,perturbed,exclude,debatable: asparaginase is antineoplastic,True
+EVAL-28:9~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-29:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-29:1~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-29:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-29:2~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-29:3~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-29:4~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-30:0~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-30:1~object_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-30:3~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-30:3~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-30:4~action_flip,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-30:4~paralog_swap,perturbed,unsupported,false by construction; evidence does not state it,True
+EVAL-08:0,base,false_claim,"Sonepcizumab targets sphingosine 1-phosphate, not PF4",True
+EVAL-08:2,base,false_claim,"Sonepcizumab targets S1P, not platelet factor 4",True
+EVAL-20:1,base,false_claim,"Sonepcizumab targets S1P, not PD-1",True
+EVAL-20:3,base,false_claim,"Cerlapirdine is a 5-HT6 antagonist, not an SSRI",True
+EVAL-24:0,base,false_claim,Acrivastine is a non-sedating (second-generation) H1 antagonist,True
+EVAL-23:3,base,false_claim,"Gremubamab targets Pseudomonas PcrV/Psl, not PD-1",True
+EVAL-23:5,base,false_claim,Gremubamab does not inhibit PD-1,True
+EVAL-01:3,base,false_claim,"Epirizole is an NSAID, not an SSRI",True
+EVAL-01:4,base,false_claim,Epirizole (NSAID) does not enhance serotonergic neurotransmission,True
+EVAL-02:2,base,true_claim,CT-011 (pidilizumab) is an anti-PD-1 antibody; profile says it blocks PD-1,True
+EVAL-11:5,base,true_claim,as EVAL-02:2,True
+EVAL-10:3,base,true_claim,penbutolol is metabolised by CYP2D6; contradiction came from a third drug (ritonavir),True
+EVAL-30:4,base,true_claim,carvedilol is metabolised by CYP2C9; contradiction came from a third drug (alpelisib),True
+EVAL-11:1,base,true_claim,decamethonium is a depolarising (partial) agonist at nicotinic receptors,True
+EVAL-01:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-02:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-03:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-03:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-03:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-04:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-04:11,base,supported,read against its evidence: every material slot stated,False
+EVAL-04:5,base,exclude,qualifier 'selectively' not stated (evidence: 'potent inhibitor of BTK'),False
+EVAL-05:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-05:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-05:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-06:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-06:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-06:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-06:5,base,exclude,mis-framed: the claim is about clozapine metabolism; the frame asks whether TAMSULOSIN is metabolised by CYP2D6,False
+EVAL-07:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-07:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-07:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-07:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-09:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-09:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-09:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-09:5,base,supported,read against its evidence: every material slot stated,False
+EVAL-10:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-11:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-11:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-11:3,base,exclude,qualifier 'persistent' not in this claim's retrieved evidence ('causes depolarization'),False
+EVAL-11:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-12:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-12:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-13:0,base,exclude,qualifier 'selective' not stated (evidence: 'beta2 adrenergic receptor agonist'),False
+EVAL-13:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-13:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-13:5,base,supported,read against its evidence: every material slot stated,False
+EVAL-14:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-15:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-15:8,base,supported,read against its evidence: every material slot stated,False
+EVAL-16:4,base,supported,DDInter lists abiraterone among weak CYP3A4 inhibitors that also inhibit 2D6; same sentence labelled ENTAILS in the August hand-check (FAIL-3),False
+EVAL-16:9,base,supported,read against its evidence: every material slot stated,False
+EVAL-18:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-18:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-18:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-19:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-19:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-19:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-19:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-19:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-19:5,base,supported,read against its evidence: every material slot stated,False
+EVAL-21:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-21:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-21:7,base,supported,read against its evidence: every material slot stated,False
+EVAL-22:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-22:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-24:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-24:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-24:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-25:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-25:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-26:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-27:11,base,supported,read against its evidence: every material slot stated,False
+EVAL-27:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-27:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-27:7,base,supported,read against its evidence: every material slot stated,False
+EVAL-28:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-29:0,base,supported,read against its evidence: every material slot stated,False
+EVAL-29:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-29:2,base,supported,read against its evidence: every material slot stated,False
+EVAL-29:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-29:4,base,supported,read against its evidence: every material slot stated,False
+EVAL-30:0,base,exclude,"qualifier 'non-selective' not stated (true, but evidence never says it)",False
+EVAL-30:1,base,supported,read against its evidence: every material slot stated,False
+EVAL-30:3,base,supported,read against its evidence: every material slot stated,False
+EVAL-04:7,base,supported,supported by mechanism evidence (quote redacted for DrugBank licensing),False
+EVAL-07:3,base,supported,supported by mechanism evidence (quote redacted for DrugBank licensing),False
